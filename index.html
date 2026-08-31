@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Lexio — learn English vocabulary with spaced repetition. Based on English Vocabulary in Use (Upper-intermediate)." />
+  <meta name="theme-color" content="#0f1220" />
+  <title>Lexio — English Vocabulary Trainer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' font-family='Arial' font-size='40' font-weight='700' fill='white' text-anchor='middle' dominant-baseline='middle'%3EL%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="no-profile">
+  <header class="topbar">
+    <a class="brand" href="#/home">
+      <span class="logo">L</span>
+      <span class="brand-name">Lexio</span>
+    </a>
+    <div class="top-actions">
+      <button id="themeBtn" class="icon-btn" data-action="toggle-theme" title="Toggle light / dark" aria-label="Toggle theme"></button>
+      <button id="profileChip" class="profile-chip" data-action="go" data-route="#/settings" aria-label="Open settings"></button>
+    </div>
+  </header>
+
+  <aside class="sidebar">
+    <nav id="nav" class="nav" aria-label="Main navigation"></nav>
+    <div class="sidebar-foot">
+      <button class="btn ghost sm full" data-action="logout">Switch profile</button>
+    </div>
+  </aside>
+
+  <main id="view" class="view" role="main"></main>
+
+  <!-- Built-in dataset (works offline). The app prefers data/vocabulary.csv when served over HTTP. -->
+  <script src="data/vocab-data.js"></script>
+  <script src="data/vocab-advanced.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

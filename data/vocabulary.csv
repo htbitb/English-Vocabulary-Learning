@@ -1,0 +1,903 @@
+﻿id,word,pos,ipa,definition,example,unit,topic,category
+u36-drought,drought,noun,/drˈaʊt/,a long period with little or no rain,The country is suffering its worst drought in decades.,36,The weather,Topics
+u36-stifling,stifling,adjective,/stˈaɪflɪŋ/,unpleasantly hot and airless,It was absolutely stifling in the crowded train.,36,The weather,Topics
+u36-chilly,chilly,adjective,/tʃˈɪli/,unpleasantly cold,"It gets chilly in the evenings, so bring a jacket.",36,The weather,Topics
+u36-drizzle,drizzle,noun,/drˈɪzəl/,"light, fine rain",A grey sky and constant drizzle ruined the picnic.,36,The weather,Topics
+u36-sleet,sleet,noun,/slˈiːt/,a mixture of rain and snow,The rain turned to sleet as the temperature dropped.,36,The weather,Topics
+u36-frost,frost,noun,/frˈɒst/,a thin layer of ice that forms in cold weather,There was a heavy frost on the car windows this morning.,36,The weather,Topics
+u36-blizzard,blizzard,noun,/blˈɪzəd/,a severe snowstorm with strong winds,The blizzard closed every road in the region.,36,The weather,Topics
+u36-thaw,thaw,verb,/θˈɔː/,(of ice or snow) to melt as it gets warmer,The snow began to thaw as the sun came out.,36,The weather,Topics
+u36-humid,humid,adjective,/hjˈuːmɪd/,(of air or weather) warm and damp,The air was hot and humid before the storm.,36,The weather,Topics
+u36-mild,mild,adjective,/mˈaɪld/,(of weather) not cold; pleasantly warm,We've had a remarkably mild winter this year.,36,The weather,Topics
+u36-overcast,overcast,adjective,/ˌəʊvəkˈæst/,covered with cloud; dull and grey,The sky was overcast all day but it didn't rain.,36,The weather,Topics
+u37-freckles,freckles,noun,/frˈɛkəlz/,small light-brown spots on the skin,She has red hair and freckles across her nose.,37,Describing people: appearance,Topics
+u37-plump,plump,adjective,/plˈʌmp/,pleasantly rounded; slightly fat,"A plump, cheerful woman served us lunch.",37,Describing people: appearance,Topics
+u37-slim,slim,adjective,/slˈɪm/,attractively thin,He stays slim by cycling to work every day.,37,Describing people: appearance,Topics
+u37-skinny,skinny,adjective,/skˈɪni/,"very thin, often in an unattractive way",The stray cat was skinny and hungry.,37,Describing people: appearance,Topics
+u37-wavy,wavy,adjective,/wˈeɪvi/,(of hair) having gentle curves,"She tied back her long, wavy hair.",37,Describing people: appearance,Topics
+u37-bald,bald,adjective,/bˈɔːld/,having little or no hair on the head,He started going bald in his thirties.,37,Describing people: appearance,Topics
+u37-chubby,chubby,adjective,/tʃˈʌbi/,"slightly fat, in a pleasant way",The baby had lovely chubby cheeks.,37,Describing people: appearance,Topics
+u37-wrinkles,wrinkles,noun,/rˈɪŋkəlz/,lines on the skin that appear with age,Laughter had left fine wrinkles around her eyes.,37,Describing people: appearance,Topics
+u37-complexion,complexion,noun,/kəmplˈɛkʃən/,the natural colour and condition of facial skin,"She has a pale, clear complexion.",37,Describing people: appearance,Topics
+u37-stocky,stocky,adjective,/stˈɒki/,"short, broad and strong-looking","The bodyguard was a stocky, muscular man.",37,Describing people: appearance,Topics
+u38-down-to-earth,down-to-earth,adjective,/dˌaʊntʊˈɜːθ/,practical and sensible; not pretentious,"Despite her fame, she's very down-to-earth.",38,Describing people: character,Topics
+u38-broad-minded,broad-minded,adjective,/brˈɔːdmˈaɪndɪd/,willing to accept views and behaviour different from your own,His parents were broad-minded and easy to talk to.,38,Describing people: character,Topics
+u38-easy-going,easy-going,adjective,/ˈiːziɡˈəʊɪŋ/,relaxed and tolerant; not easily worried,My boss is easy-going about working hours.,38,Describing people: character,Topics
+u38-stubborn,stubborn,adjective,/stˈʌbən/,determined not to change your mind,He's too stubborn to admit he was wrong.,38,Describing people: character,Topics
+u38-reliable,reliable,adjective,/rɪlˈaɪəbəl/,able to be trusted or depended on,She's a reliable friend who always keeps her word.,38,Describing people: character,Topics
+u38-eccentric,eccentric,adjective,/ɛksˈɛntrɪk/,behaving in a strange or unusual way,Our neighbour is a charming but eccentric old man.,38,Describing people: character,Topics
+u38-sensible,sensible,adjective,/sˈɛnsɪbəl/,practical and showing good judgement,It was sensible of you to book the tickets early.,38,Describing people: character,Topics
+u38-moody,moody,adjective,/mˈuːdi/,having sudden changes of mood for no clear reason,Teenagers can be moody and unpredictable.,38,Describing people: character,Topics
+u38-generous,generous,adjective,/dʒˈɛnərəs/,"willing to give money, help or time freely",It was very generous of them to pay for dinner.,38,Describing people: character,Topics
+u38-cheerful,cheerful,adjective,/tʃˈiəfəl/,noticeably happy and positive,She gave us a cheerful wave from the window.,38,Describing people: character,Topics
+u43-degree,degree,noun,/dɪɡrˈiː/,a qualification given by a university,She has a degree in economics.,43,Education,Topics
+u43-undergraduate,undergraduate,noun,/ˌʌndəɡrˈædjuːət/,a student studying for a first university degree,He met his wife when they were undergraduates.,43,Education,Topics
+u43-revise,revise,verb,/rɪvˈaɪz/,"to study again what you have learned, before an exam",I need to revise for my chemistry test.,43,Education,Topics
+u43-lecture,lecture,noun,/lˈɛktʃə/,a formal talk given to a group of students,The lecture on climate change was fascinating.,43,Education,Topics
+u43-graduate,graduate,verb,/ɡrˈædjuːət/,to complete a university degree successfully,She graduated from Oxford last summer.,43,Education,Topics
+u43-term,term,noun,/tˈɜːm/,one of the periods the school or university year is divided into,The autumn term starts in September.,43,Education,Topics
+u43-scholarship,scholarship,noun,/skˈɒləʃˌɪp/,money given to a student to pay for their studies,He won a scholarship to study abroad.,43,Education,Topics
+u43-tuition,tuition,noun,/tjuːˈɪʃən/,"teaching, especially of one person or a small group",Private tuition helped her pass the exam.,43,Education,Topics
+u43-curriculum,curriculum,noun,/kʌrˈɪkjʊləm/,the subjects included in a course of study,Coding is now part of the school curriculum.,43,Education,Topics
+u43-fail,fail,verb,/fˈeɪl/,to not pass an exam or test,He was upset that he failed his driving test.,43,Education,Topics
+u44-redundant,redundant,adjective,/rɪdˈʌndənt/,no longer employed because there is no more work available,Two hundred workers were made redundant when the factory closed.,44,Work,Topics
+u44-commute,commute,verb,/kəmjˈuːt/,to travel regularly to and from work,I commute forty minutes each way by train.,44,Work,Topics
+u44-promotion,promotion,noun,/prəmˈəʊʃən/,a move to a more senior job,She got a promotion after only a year.,44,Work,Topics
+u44-salary,salary,noun,/sˈæləri/,"fixed regular pay for a job, usually paid monthly",The job offers a competitive salary and benefits.,44,Work,Topics
+u44-self-employed,self-employed,adjective,/sˈɛlfɛmplˈɔɪd/,working for yourself rather than for an employer,"As a self-employed designer, she sets her own hours.",44,Work,Topics
+u44-retire,retire,verb,/rɪtˈaɪə/,"to stop working, usually because of your age",He plans to retire at sixty.,44,Work,Topics
+u44-overtime,overtime,noun,/ˈəʊvətˌaɪm/,time worked beyond normal hours; pay for that time,We worked overtime to meet the deadline.,44,Work,Topics
+u44-deadline,deadline,noun,/dˈɛdlaɪn/,a time by which something must be finished,I'm under pressure to meet a tight deadline.,44,Work,Topics
+u44-apply,apply,verb,/əplˈaɪ/,"to make a formal request, especially for a job",She applied for three jobs this week.,44,Work,Topics
+u44-shift,shift,noun,/ʃˈɪft/,a set period of work; a scheduled working session,He works the night shift at the hospital.,44,Work,Topics
+u48-spicy,spicy,adjective,/spˈaɪsi/,strongly flavoured with spices,I love spicy food like curry.,48,Food,Topics
+u48-roast,roast,verb,/rˈəʊst/,to cook food in an oven or over a fire,We roast a chicken every Sunday.,48,Food,Topics
+u48-boil,boil,verb,/bˈɔɪl/,to cook food in very hot water,Boil the pasta for ten minutes.,48,Food,Topics
+u48-fry,fry,verb,/frˈaɪ/,to cook food in hot oil or fat,Fry the onions until they are golden.,48,Food,Topics
+u48-raw,raw,adjective,/rˈɔː/,not cooked,Sushi is made with raw fish.,48,Food,Topics
+u48-ripe,ripe,adjective,/rˈaɪp/,(of fruit) fully grown and ready to eat,These bananas aren't ripe yet.,48,Food,Topics
+u48-stale,stale,adjective,/stˈeɪl/,no longer fresh,The bread had gone stale and hard.,48,Food,Topics
+u48-tasty,tasty,adjective,/tˈeɪsti/,having a pleasant flavour,"That was a really tasty meal, thank you.",48,Food,Topics
+u48-tender,tender,adjective,/tˈɛndə/,(of food) soft and easy to cut or chew,The meat was so tender it fell off the bone.,48,Food,Topics
+u48-stir-fry,stir-fry,verb,/stˈɜːfrˈaɪ/,to fry small pieces of food quickly while stirring,Stir-fry the vegetables over a high heat.,48,Food,Topics
+u53-sore,sore,adjective,/sˈɔː/,"painful, especially when touched",I've got a sore throat and a headache.,53,Health and medicine,Topics
+u53-prescribe,prescribe,verb,/prɪskrˈaɪb/,(of a doctor) to say what medicine or treatment to have,The doctor prescribed antibiotics.,53,Health and medicine,Topics
+u53-symptom,symptom,noun,/sˈɪmptəm/,a sign that you have an illness,A high temperature is a common symptom of flu.,53,Health and medicine,Topics
+u53-recover,recover,verb,/rɪkˈʌvə/,to become healthy again after illness,It took her a month to recover from the operation.,53,Health and medicine,Topics
+u53-bruise,bruise,noun,/brˈuːz/,a dark mark on the skin caused by a knock,She had a nasty bruise on her knee.,53,Health and medicine,Topics
+u53-sprain,sprain,verb,/sprˈeɪn/,to injure a joint by twisting it,He sprained his ankle playing football.,53,Health and medicine,Topics
+u53-cough,cough,verb,/kˈɒf/,to force air out of your throat with a sudden noise,She's been coughing all night.,53,Health and medicine,Topics
+u53-painkiller,painkiller,noun,/pˈeɪŋkɪlə/,a medicine that reduces pain,Take a painkiller if your head still hurts.,53,Health and medicine,Topics
+u53-surgery,surgery,noun,/sˈɜːdʒəri/,medical treatment that involves cutting the body,He needs surgery on his knee.,53,Health and medicine,Topics
+u53-swollen,swollen,adjective,/swˈəʊlən/,larger than normal because of injury or illness,My ankle is swollen and painful.,53,Health and medicine,Topics
+u58-download,download,verb,/dˈaʊnləʊd/,to copy data from the Internet onto your device,It took a minute to download the file.,58,Computers and the Internet,Topics
+u58-upload,upload,verb,/ˈʌpləʊd/,to send data from your device to the Internet,She uploaded the photos to the cloud.,58,Computers and the Internet,Topics
+u58-browser,browser,noun,/brˈaʊzə/,a program used to view pages on the web,Open your browser and go to the website.,58,Computers and the Internet,Topics
+u58-crash,crash,verb,/krˈæʃ/,(of a computer) to stop working suddenly,My laptop crashed and I lost my work.,58,Computers and the Internet,Topics
+u58-attachment,attachment,noun,/ətˈætʃmənt/,a file sent together with an email,I've sent the report as an attachment.,58,Computers and the Internet,Topics
+u58-log-in,log in,phrasal verb,/lˈɒɡ ˈɪn/,to enter a computer system using a username and password,You need a password to log in.,58,Computers and the Internet,Topics
+u58-wireless,wireless,adjective,/wˈaɪələs/,not using wires; using radio signals,The office has a wireless network.,58,Computers and the Internet,Topics
+u58-software,software,noun,/sˈɒftweə/,the programs used by a computer,We need to update the software.,58,Computers and the Internet,Topics
+u58-browse,browse,verb,/brˈaʊz/,to look through information on the Internet without a fixed aim,I was just browsing for cheap flights.,58,Computers and the Internet,Topics
+u58-back-up,back up,phrasal verb,/bˈæk ˈʌp/,to make a spare copy of computer data,Remember to back up your files regularly.,58,Computers and the Internet,Topics
+u61-burglary,burglary,noun,/bˈɜːɡləri/,the crime of breaking into a building to steal,There have been several burglaries in our street.,61,Crime,Topics
+u61-blackmail,blackmail,noun,/blˈækmeɪl/,demanding money by threatening to reveal secrets,He was arrested for blackmail.,61,Crime,Topics
+u61-verdict,verdict,noun,/vˈɜːdɪkt/,the decision of a jury on guilt or innocence,The jury reached a verdict of not guilty.,61,Crime,Topics
+u61-witness,witness,noun,/wˈɪtnəs/,a person who sees a crime or event happen,A witness described the getaway car.,61,Crime,Topics
+u61-shoplifting,shoplifting,noun,/ʃˈɒplɪftɪŋ/,stealing goods from a shop,She was caught shoplifting cosmetics.,61,Crime,Topics
+u61-mugging,mugging,noun,/mˈʌɡɪŋ/,a violent robbery in a public place,Muggings tend to rise after dark.,61,Crime,Topics
+u61-trial,trial,noun,/trˈaɪəl/,a formal examination of evidence in a court,The trial lasted three weeks.,61,Crime,Topics
+u61-guilty,guilty,adjective,/ɡˈɪlti/,having committed a crime; responsible for something bad,The court found him guilty of fraud.,61,Crime,Topics
+u61-arrest,arrest,verb,/ərˈɛst/,(of the police) to take someone into custody,Two men were arrested at the scene.,61,Crime,Topics
+u61-evidence,evidence,noun,/ˈɛvɪdəns/,facts or objects that prove something in court,There wasn't enough evidence to convict her.,61,Crime,Topics
+u62-earn,earn,verb,/ˈɜːn/,to get money for work that you do,She earns a good salary as an engineer.,62,Money,Topics
+u62-overdrawn,overdrawn,adjective,/ˈəʊvədrˌɔːn/,having taken more money out of a bank account than it holds,I'm overdrawn again at the end of the month.,62,Money,Topics
+u62-borrow,borrow,verb,/bˈɒrəʊ/,to take money and agree to return it,Can I borrow twenty pounds until Friday?,62,Money,Topics
+u62-lend,lend,verb,/lˈɛnd/,to give money that will be returned later,The bank agreed to lend them the money.,62,Money,Topics
+u62-afford,afford,verb,/əfˈɔːd/,to have enough money for something,We can't afford a holiday this year.,62,Money,Topics
+u62-budget,budget,noun,/bˈʌdʒɪt/,a plan of how to spend your money,A monthly budget helps me control my spending.,62,Money,Topics
+u62-mortgage,mortgage,noun,/mˈɔːɡɪdʒ/,a loan used to buy a house,They took out a thirty-year mortgage.,62,Money,Topics
+u62-loan,loan,noun,/lˈəʊn/,money that is borrowed,He took out a loan to start his business.,62,Money,Topics
+u62-invest,invest,verb,/ɪnvˈɛst/,to put money into something to make a profit,She invested her savings in shares.,62,Money,Topics
+u62-refund,refund,noun,/rɪfˈʌnd/,money that is paid back to you,I returned the shirt and got a full refund.,62,Money,Topics
+u64-grateful,grateful,adjective,/ɡrˈeɪtfəl/,feeling thankful,I'm really grateful for all your help.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-frustration,frustration,noun,/frʌstrˈeɪʃən/,the feeling of being blocked or unable to do something,He kicked the door in frustration.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-delighted,delighted,adjective,/dɪlˈaɪtɪd/,very pleased,We were delighted to hear your good news.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-anxious,anxious,adjective,/ˈæŋʃəs/,worried and nervous,She felt anxious before the interview.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-content,content,adjective,/kˈɒntɛnt/,happy and satisfied,He's content with his simple life in the country.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-miserable,miserable,adjective,/mˈɪzrəbəl/,very unhappy,"The cold, wet weather made everyone miserable.",64,Pleasant and unpleasant feelings,Feelings and actions
+u64-relieved,relieved,adjective,/rɪlˈiːvd/,glad that something unpleasant has ended or not happened,I was relieved when the exam was over.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-jealous,jealous,adjective,/dʒˈɛləs/,unhappy because someone has something you want,He gets jealous when she talks to others.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-thrilled,thrilled,adjective,/θrˈɪld/,extremely pleased and excited,She was thrilled with her birthday present.,64,Pleasant and unpleasant feelings,Feelings and actions
+u64-fed-up,fed up,adjective,/fˈɛd ˈʌp/,"bored, unhappy or annoyed (informal)",I'm fed up with waiting for the bus.,64,Pleasant and unpleasant feelings,Feelings and actions
+u78-under-the-weather,under the weather,idiom,/ˌʌndə ðə wˈɛðə/,slightly ill,I'm feeling a bit under the weather today.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-piece-of-cake,a piece of cake,idiom,/ə pˈiːs ɒv kˈeɪk/,something very easy to do,The exam was a piece of cake.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-blue-moon,once in a blue moon,idiom,/wˈʌns ɪn ə blˈuː mˈuːn/,very rarely,We only eat out once in a blue moon.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-arm-and-leg,cost an arm and a leg,idiom,/kˈɒst ən ˈɑːm ænd ə lˈɛɡ/,to be very expensive,That car must have cost an arm and a leg.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-break-the-ice,break the ice,idiom,/brˈeɪk ðɪ ˈaɪs/,to make people feel more relaxed with each other,A quick joke helped break the ice.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-feel-blue,feel blue,idiom,/fˈiːl blˈuː/,to feel sad,She's been feeling blue since he left.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-hit-the-roof,hit the roof,idiom,/hˈɪt ðə rˈuːf/,to become very angry,Dad hit the roof when he saw the bill.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-pull-leg,pull someone's leg,idiom,/pˈʊl sˈʌmwɒnz lˈɛɡ/,to joke with someone by telling them something untrue,"Don't worry, I'm only pulling your leg.",78,Idioms and fixed expressions,Idiomatic expressions
+u78-out-of-the-blue,out of the blue,idiom,/ˌaʊtəv ðə blˈuː/,"unexpectedly, without warning",She called me out of the blue after ten years.,78,Idioms and fixed expressions,Idiomatic expressions
+u78-rip-off,a rip-off,idiom,/ə rˈɪpˈɒf/,something that is much too expensive (informal),Ten pounds for a coffee is a rip-off.,78,Idioms and fixed expressions,Idiomatic expressions
+u89-get-by,get by,phrasal verb,/ɡɛt bˈaɪ/,to manage with what you have,We can get by on very little money.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-over,get over,phrasal verb,/ɡɛt ˈəʊvə/,to recover from an illness or bad experience,It took him ages to get over the flu.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-on-with,get on with,phrasal verb,/ɡɛt ˈɒn wɪð/,to have a good relationship with someone,I get on well with my colleagues.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-away-with,get away with,phrasal verb,/ɡɛt əwˈeɪ wɪð/,to escape punishment for something,He cheated and got away with it.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-rid-of,get rid of,phrasal verb,/ɡɛt rˈɪd ɒv/,to remove or throw away something unwanted,We need to get rid of these old boxes.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-across,get across,phrasal verb,/ɡɛt əkrˈɒs/,to make something understood,She struggled to get her point across.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-through,get through,phrasal verb,/ɡɛt θrˈuː/,to succeed in contacting someone; to finish something,I couldn't get through to the office.,89,Expressions with get,Phrasal verbs and expressions
+u89-get-up,get up,phrasal verb,/ɡɛt ˈʌp/,to get out of bed,I get up at six every morning.,89,Expressions with get,Phrasal verbs and expressions
+adv-advocate,advocate,verb,/ˈædvəkˌeɪt/,"to publicly support a plan, idea, or way of doing things",She advocates a plant-based diet for health reasons.,,Advanced 1,Advanced
+adv-affordable,affordable,adjective,/əfˈɔːdəbəl/,cheap enough for people to be able to buy,The city needs more affordable housing.,,Advanced 1,Advanced
+adv-appeal,appeal,verb,/əpˈiːl/,to ask a higher court to change a decision,He appealed against the sentence.,,Advanced 1,Advanced
+adv-artificial,artificial,adjective,/ˌɑːtɪfˈɪʃəl/,made by humans rather than natural,Artificial intelligence is advancing fast.,,Advanced 1,Advanced
+adv-asset,asset,noun,/ˈæsɛt/,something valuable that a person or company owns,The house is their main asset.,,Advanced 1,Advanced
+adv-bias,bias,noun,/bˈaɪəs/,an unfair preference for or against someone or something,The report was criticised for political bias.,,Advanced 1,Advanced
+adv-broke,broke,adjective,/brˈəʊk/,having no money (informal),I'm completely broke until payday.,,Advanced 1,Advanced
+adv-campaign,campaign,verb,/kæmpˈeɪn/,to work in an organised way towards a goal,They campaigned for equal rights.,,Advanced 1,Advanced
+adv-chronic,chronic,adjective,/krˈɒnɪk/,(of illness) lasting for a long time,She has chronic back pain.,,Advanced 1,Advanced
+adv-climate,climate,noun,/klˈaɪmət/,the usual weather conditions of an area,"The region has a dry, hot climate.",,Advanced 1,Advanced
+adv-coalition,coalition,noun,/kˌəʊəlˈɪʃən/,a government formed by two or more parties,The two parties formed a coalition.,,Advanced 1,Advanced
+adv-component,component,noun,/kəmpˈəʊnənt/,one of the parts that make up a whole,Trust is an essential component of teamwork.,,Advanced 1,Advanced
+adv-compound,compound,noun,/kˈɒmpaʊnd/,a substance made of two or more elements,Water is a chemical compound.,,Advanced 1,Advanced
+adv-comprehensive,comprehensive,adjective,/kˌɒmprɪhˈɛnsɪv/,including everything or nearly everything,The guide gives a comprehensive list of hotels.,,Advanced 1,Advanced
+adv-conduct,conduct,verb,/kˈɒndʌkt/,to organise and carry out an activity,They conducted a large survey.,,Advanced 1,Advanced
+adv-conservation,conservation,noun,/kˌɒnsəvˈeɪʃən/,the protection of nature,She works in wildlife conservation.,,Advanced 1,Advanced
+adv-conservative,conservative,adjective,/kənsˈɜːvətˌɪv/,favouring tradition and cautious about change,Older voters tend to be more conservative.,,Advanced 1,Advanced
+adv-contemporary,contemporary,adjective,/kəntˈɛmpərəri/,belonging to the present time,The gallery specialises in contemporary art.,,Advanced 1,Advanced
+adv-controversial,controversial,adjective,/kˌɒntrəvˈɜːʃəl/,causing strong public disagreement,The law remains deeply controversial.,,Advanced 1,Advanced
+adv-corruption,corruption,noun,/kərˈʌpʃən/,dishonest use of power for personal gain,The scandal exposed widespread corruption.,,Advanced 1,Advanced
+adv-custody,custody,noun,/kˈʌstədi/,the state of being kept by the police,The suspect was held in custody overnight.,,Advanced 1,Advanced
+adv-cutting-edge,cutting-edge,adjective,/kˈʌtɪŋˈɛdʒ/,very modern and advanced,The lab does cutting-edge research.,,Advanced 1,Advanced
+adv-database,database,noun,/dˈeɪtəbˌeɪs/,an organised store of information on a computer,Their customer database is huge.,,Advanced 1,Advanced
+adv-democracy,democracy,noun,/dɪmˈɒkrəsi/,a system of government by elected representatives,The country became a democracy in 1990.,,Advanced 1,Advanced
+adv-diagnosis,diagnosis,noun,/dˌaɪəɡnˈəʊsɪs/,the identification of an illness,An early diagnosis can save lives.,,Advanced 1,Advanced
+adv-digital,digital,adjective,/dˈɪdʒɪtəl/,using computer technology,Everything has moved to digital media.,,Advanced 1,Advanced
+adv-discrimination,discrimination,noun,/dɪskrˌɪmɪnˈeɪʃən/,unfair treatment of a particular group,There are strict laws against discrimination.,,Advanced 1,Advanced
+adv-disorder,disorder,noun,/dɪsˈɔːdə/,an illness that disturbs normal functioning,He was treated for a sleep disorder.,,Advanced 1,Advanced
+adv-domain,domain,noun,/dəmˈeɪn/,"an area of activity, interest, or knowledge",That question lies outside my domain of expertise.,,Advanced 1,Advanced
+adv-exhibition,exhibition,noun,/ɛksɪbˈɪʃən/,a public display of art or other objects,We visited an exhibition of modern art.,,Advanced 1,Advanced
+adv-experiment,experiment,noun,/ɛkspˈɛrɪmənt/,a scientific test to discover something,They ran a carefully controlled experiment.,,Advanced 1,Advanced
+adv-experimental,experimental,adjective,/ɛkspˌɛrɪmˈɛntəl/,based on new tests or ideas not yet proven,She is on an experimental treatment.,,Advanced 1,Advanced
+adv-fiscal,fiscal,adjective,/fˈɪskəl/,relating to government money and taxes,The government tightened fiscal policy.,,Advanced 1,Advanced
+adv-framework,framework,noun,/frˈeɪmwɜːk/,a basic structure of ideas or rules,The law provides a framework for protecting data.,,Advanced 1,Advanced
+adv-fraud,fraud,noun,/frˈɔːd/,the crime of deceiving people to get money,He was convicted of fraud.,,Advanced 1,Advanced
+adv-fundamental,fundamental,adjective,/fˌʌndəmˈɛntəl/,forming an essential base; central,Honesty is fundamental to any friendship.,,Advanced 1,Advanced
+adv-genre,genre,noun,/ʒˈɒnrə/,"a category of art, music, or writing",Horror is her favourite film genre.,,Advanced 1,Advanced
+adv-gravity,gravity,noun,/ɡrˈævɪti/,the force that pulls objects toward the Earth,Gravity makes objects fall to the ground.,,Advanced 1,Advanced
+adv-implement,implement,verb,/ˈɪmplɪmənt/,to put a decision or plan into action,The school implemented the new timetable in September.,,Advanced 1,Advanced
+adv-infrastructure,infrastructure,noun,/ˈɪnfrəstrˌʌktʃə/,the basic systems a country or organisation needs to work,The region needs investment in roads and other infrastructure.,,Advanced 1,Advanced
+adv-initiative,initiative,noun,/ɪnˈɪʃiətˌɪv/,the ability to act and decide on your own,She showed great initiative in solving it.,,Advanced 1,Advanced
+adv-innocent,innocent,adjective,/ˈɪnəsənt/,not guilty of a crime,The court found her innocent.,,Advanced 1,Advanced
+adv-innovation,innovation,noun,/ˌɪnəvˈeɪʃən/,"a new method, idea, or product",The firm is known for innovation.,,Advanced 1,Advanced
+adv-legislation,legislation,noun,/lˌɛdʒɪslˈeɪʃən/,laws considered together,New environmental legislation was passed.,,Advanced 1,Advanced
+adv-legitimate,legitimate,adjective,/lədʒˈɪtɪmət/,lawful and reasonable,It is a perfectly legitimate business.,,Advanced 1,Advanced
+adv-liberal,liberal,adjective,/lˈɪbərəl/,open to new ideas; favouring individual freedom,They hold fairly liberal views.,,Advanced 1,Advanced
+adv-mainstream,mainstream,adjective,/mˈeɪnstriːm/,accepted by or familiar to most people,The band finally reached a mainstream audience.,,Advanced 1,Advanced
+adv-medium,medium,noun,/mˈiːdiəm/,a material or means used to express art,Oil paint is her favourite medium.,,Advanced 1,Advanced
+adv-narrative,narrative,noun,/nˈærətˌɪv/,a story or an account of events,The book has a gripping narrative.,,Advanced 1,Advanced
+adv-notion,notion,noun,/nˈəʊʃən/,a belief or idea,He rejected the notion that money brings happiness.,,Advanced 1,Advanced
+adv-objective,objective,adjective,/ɒbdʒˈɛktɪv/,not influenced by personal feelings,A judge must remain objective at all times.,,Advanced 1,Advanced
+adv-organic,organic,adjective,/ɔːɡˈænɪk/,grown without artificial chemicals,She only buys organic vegetables.,,Advanced 1,Advanced
+adv-pace,pace,verb,/pˈeɪs/,"to walk back and forth, especially when anxious",He paced the corridor while he waited.,,Advanced 1,Advanced
+adv-plot,plot,noun,/plˈɒt/,the series of events that make up a story,"The film has a clever, twisting plot.",,Advanced 1,Advanced
+adv-pollution,pollution,noun,/pəlˈuːʃən/,harmful substances in the environment,Air pollution is worst in the city centre.,,Advanced 1,Advanced
+adv-portrait,portrait,noun,/pˈɔːtreɪt/,a painting or photograph of a person,She painted a portrait of her father.,,Advanced 1,Advanced
+adv-poverty,poverty,noun,/pˈɒvəti/,the state of being extremely poor,Millions of people still live in poverty.,,Advanced 1,Advanced
+adv-preserve,preserve,verb,/prɪzˈɜːv/,to keep something safe from harm or change,We must preserve the ancient forest.,,Advanced 1,Advanced
+adv-promote,promote,verb,/prəmˈəʊt/,to give someone a more important job,She was promoted to director.,,Advanced 1,Advanced
+adv-propaganda,propaganda,noun,/prˌɒpəɡˈændə/,biased information used to promote a view,The film was pure wartime propaganda.,,Advanced 1,Advanced
+adv-protest,protest,verb,/prˈəʊtɛst/,to show public disagreement about something,Thousands protested against the war.,,Advanced 1,Advanced
+adv-radiation,radiation,noun,/rˌeɪdɪˈeɪʃən/,energy sent out as rays or particles,Too much radiation is harmful.,,Advanced 1,Advanced
+adv-radical,radical,adjective,/rˈædɪkəl/,favouring complete or extreme change,The party proposed radical reforms.,,Advanced 1,Advanced
+adv-regime,regime,noun,/reɪʒˈiːm/,"a government, especially an authoritarian one",The brutal regime finally fell.,,Advanced 1,Advanced
+adv-revenue,revenue,noun,/rˈɛvənjˌuː/,money that a business or government receives,Tax revenue fell sharply last year.,,Advanced 1,Advanced
+adv-scope,scope,noun,/skˈəʊp/,the range of a subject or activity,That topic is beyond the scope of this report.,,Advanced 1,Advanced
+adv-self-conscious,self-conscious,adjective,/sˈɛlfkˈɒnʃəs/,worried and embarrassed about what others think of you,She felt self-conscious about her accent.,,Advanced 1,Advanced
+adv-sentence,sentence,noun,/sˈɛntəns/,the punishment given by a court,He received a ten-year sentence.,,Advanced 1,Advanced
+adv-species,species,noun,/spˈiːsiːz/,a group of similar living things that can breed together,The tiger is an endangered species.,,Advanced 1,Advanced
+adv-spectrum,spectrum,noun,/spˈɛktrəm/,a complete range of related qualities or ideas,Opinions ranged across the whole political spectrum.,,Advanced 1,Advanced
+adv-sue,sue,verb,/sˈuː/,to take legal action against someone,She sued the newspaper for libel.,,Advanced 1,Advanced
+adv-sustainable,sustainable,adjective,/səstˈeɪnəbəl/,able to continue without harming the environment,We need sustainable energy sources.,,Advanced 1,Advanced
+adv-terminal,terminal,adjective,/tˈɜːmɪnəl/,(of an illness) that will cause death,She was diagnosed with terminal cancer.,,Advanced 1,Advanced
+adv-testimony,testimony,noun,/tˈɛstɪməni/,a formal statement given in court,Her testimony was very convincing.,,Advanced 1,Advanced
+adv-therapy,therapy,noun,/θˈɛrəpi/,treatment for a physical or mental problem,He is having physical therapy for his knee.,,Advanced 1,Advanced
+adv-toxic,toxic,adjective,/tˈɒksɪk/,poisonous,The factory dumped toxic waste.,,Advanced 1,Advanced
+adv-tropical,tropical,adjective,/trˈɒpɪkəl/,from the hot regions near the equator,They explored a tropical rainforest.,,Advanced 1,Advanced
+adv-upgrade,upgrade,verb,/ˈʌpɡreɪd/,to improve something to a higher standard,We upgraded all the servers.,,Advanced 1,Advanced
+adv-vulnerable,vulnerable,adjective,/vˈʌlnərəbəl/,easily harmed emotionally or physically,After the loss she felt vulnerable and alone.,,Advanced 1,Advanced
+adv-warrant,warrant,noun,/wˈɒrənt/,an official document allowing arrest or search,Police had a warrant to search the flat.,,Advanced 1,Advanced
+adv-welfare,welfare,noun,/wˈɛlfeə/,help given by the state to those in need,Many families depend on the welfare system.,,Advanced 1,Advanced
+adv-abstract,abstract,adjective,/ˈæbstrækt/,based on general ideas rather than physical things,Justice and freedom are abstract concepts.,,Advanced 2,Advanced
+adv-accent,accent,noun,/ˈæksənt/,a way of pronouncing a language,He has a strong French accent.,,Advanced 2,Advanced
+adv-activist,activist,noun,/ˈæktɪvˌɪst/,a person who campaigns for social or political change,She is a well-known environmental activist.,,Advanced 2,Advanced
+adv-acute,acute,adjective,/əkjˈuːt/,(of illness) severe and sudden,He was rushed in with acute appendicitis.,,Advanced 2,Advanced
+adv-adapt,adapt,verb,/ədˈæpt/,to change a work for a new form or use,The novel was adapted for television.,,Advanced 2,Advanced
+adv-algorithm,algorithm,noun,/ˈælɡərˌɪθəm/,a set of steps for solving a problem,The app uses a clever search algorithm.,,Advanced 2,Advanced
+adv-assess,assess,verb,/əsˈɛs/,"to judge the quality, value, or importance of something",Examiners assess each essay against clear criteria.,,Advanced 2,Advanced
+adv-assumption,assumption,noun,/əsˈʌmpʃən/,something accepted as true without proof,The plan is based on the assumption that prices will rise.,,Advanced 2,Advanced
+adv-audit,audit,verb,/ˈɔːdɪt/,to officially examine financial accounts,The firm audits its books every year.,,Advanced 2,Advanced
+adv-bail,bail,noun,/bˈeɪl/,money paid so an accused person can be free before trial,She was released on bail.,,Advanced 2,Advanced
+adv-breach,breach,verb,/brˈiːtʃ/,to break a law or agreement,They breached the terms of the contract.,,Advanced 2,Advanced
+adv-compelling,compelling,adjective,/kəmpˈɛlɪŋ/,holding your attention completely,It is a compelling and moving story.,,Advanced 2,Advanced
+adv-competent,competent,adjective,/kˈɒmpɪtənt/,having enough skill to do something well,She is a competent and reliable employee.,,Advanced 2,Advanced
+adv-consensus,consensus,noun,/kənsˈɛnsəs/,a general agreement among a group,"After long talks, the members reached a consensus.",,Advanced 2,Advanced
+adv-corrupt,corrupt,adjective,/kərˈʌpt/,dishonestly using power for personal gain,A corrupt official took the bribe.,,Advanced 2,Advanced
+adv-dash,dash,verb,/dˈæʃ/,to move or run somewhere quickly,She dashed out into the rain.,,Advanced 2,Advanced
+adv-defendant,defendant,noun,/dɪfˈɛndənt/,the person accused in a court case,The defendant pleaded not guilty.,,Advanced 2,Advanced
+adv-deficit,deficit,noun,/dˈɛfɪsˌɪt/,the amount by which money spent is more than money received,The government is trying to cut the deficit.,,Advanced 2,Advanced
+adv-demanding,demanding,adjective,/dɪmˈændɪŋ/,"needing a lot of time, effort, or skill",Nursing is a demanding job.,,Advanced 2,Advanced
+adv-elaborate,elaborate,verb,/ɪlˈæbərˌeɪt/,to give more detail about something,Could you elaborate on that point?,,Advanced 2,Advanced
+adv-elegant,elegant,adjective,/ˈɛlɪɡənt/,graceful and stylish,She wore an elegant evening gown.,,Advanced 2,Advanced
+adv-emissions,emissions,noun,/ɪmˈɪʃənz/,gases sent out into the air,The country pledged to cut carbon emissions.,,Advanced 2,Advanced
+adv-enforce,enforce,verb,/ɛnfˈɔːs/,to make people obey a law or rule,Police enforce the speed limit here.,,Advanced 2,Advanced
+adv-enhance,enhance,verb,/ɛnhˈæns/,to improve the quality or value of something,Soft lighting enhances the mood of the room.,,Advanced 2,Advanced
+adv-entrepreneur,entrepreneur,noun,/ˌɒntrɪprənjˈʊə/,a person who starts a business and takes risks,She is a successful tech entrepreneur.,,Advanced 2,Advanced
+adv-exhibit,exhibit,verb,/ɛɡzˈɪbɪt/,to show something in public,The gallery exhibits local artists.,,Advanced 2,Advanced
+adv-expertise,expertise,noun,/ˌɛkspətˈiːz/,special skill or knowledge,We lack the technical expertise for this.,,Advanced 2,Advanced
+adv-explicit,explicit,adjective,/ɛksplˈɪsɪt/,stated clearly and openly,He gave explicit instructions on what to do.,,Advanced 2,Advanced
+adv-facilitate,facilitate,verb,/fəsˈɪlɪtˌeɪt/,to make an action or process easier,A shared language facilitates trade between the regions.,,Advanced 2,Advanced
+adv-fatal,fatal,adjective,/fˈeɪtəl/,causing death,He took a fatal dose of the drug.,,Advanced 2,Advanced
+adv-fossil-fuel,fossil fuel,noun,/fˈɒsəl fjˈuːəl/,a fuel such as coal or oil formed from ancient remains,Burning fossil fuels releases carbon.,,Advanced 2,Advanced
+adv-grief,grief,noun,/ɡrˈiːf/,"very deep sadness, especially after a death",She was overcome with grief.,,Advanced 2,Advanced
+adv-habitat,habitat,noun,/hˈæbɪtˌæt/,the natural home of an animal or plant,Logging destroys the panda's habitat.,,Advanced 2,Advanced
+adv-harvest,harvest,verb,/hˈɑːvɪst/,to gather a crop,They harvest the wheat in August.,,Advanced 2,Advanced
+adv-ideology,ideology,noun,/ˌaɪdɪˈɒlədʒi/,a system of political ideas and beliefs,The party is driven by free-market ideology.,,Advanced 2,Advanced
+adv-immune,immune,adjective,/ɪmjˈuːn/,protected against a particular disease,"Once you have had it, you are immune.",,Advanced 2,Advanced
+adv-impose,impose,verb,/ɪmpˈəʊz/,"to force a rule, tax, or punishment on people",The government imposed a night curfew.,,Advanced 2,Advanced
+adv-incentive,incentive,noun,/ɪnsˈɛntɪv/,something that encourages you to do something,Bonuses are an incentive to work harder.,,Advanced 2,Advanced
+adv-indigenous,indigenous,adjective,/ɪndˈɪdʒənəs/,naturally existing in a place; native,The park protects indigenous plants.,,Advanced 2,Advanced
+adv-inequality,inequality,noun,/ɪniːkwˈɒlɪti/,an unfair difference between groups in society,Income inequality has been growing.,,Advanced 2,Advanced
+adv-inflation,inflation,noun,/ɪnflˈeɪʃən/,a general rise in prices over time,High inflation eroded their savings.,,Advanced 2,Advanced
+adv-innovative,innovative,adjective,/ˈɪnəvˌeɪtɪv/,introducing or using new ideas,It is an innovative and clever design.,,Advanced 2,Advanced
+adv-integral,integral,adjective,/ˈɪntɪɡrəl/,necessary and forming part of a whole,Practice is an integral part of learning.,,Advanced 2,Advanced
+adv-justify,justify,verb,/dʒˈʌstɪfˌaɪ/,to give a good reason for something,Can you justify spending so much on the project?,,Advanced 2,Advanced
+adv-lean,lean,adjective,/lˈiːn/,thin and fit,"He had a lean, athletic build.",,Advanced 2,Advanced
+adv-leap,leap,verb,/lˈiːp/,to jump a long way or high,The cat leapt onto the wall.,,Advanced 2,Advanced
+adv-liability,liability,noun,/lˌaɪəbˈɪlɪti/,a debt or financial obligation,The loan is a long-term liability.,,Advanced 2,Advanced
+adv-lobby,lobby,verb,/lˈɒbi/,to try to influence lawmakers,Industry groups lobbied against the tax.,,Advanced 2,Advanced
+adv-mentor,mentor,noun,/mˈɛntɔː/,an experienced person who advises a less experienced one,She became my mentor early in my career.,,Advanced 2,Advanced
+adv-modest,modest,adjective,/mˈɒdɪst/,not boasting about your abilities or achievements,She is very modest about her talent.,,Advanced 2,Advanced
+adv-monetary,monetary,adjective,/mˈʌnɪtəri/,relating to money or currency,The bank sets monetary policy.,,Advanced 2,Advanced
+adv-negotiate,negotiate,verb,/nɪɡˈəʊʃɪˌeɪt/,to try to reach agreement by discussion,They negotiated a much better deal.,,Advanced 2,Advanced
+adv-nutrition,nutrition,noun,/njuːtrˈɪʃən/,the process of getting the food needed for health,Good nutrition is vital for children.,,Advanced 2,Advanced
+adv-offence,offence,noun,/əfˈɛns/,an illegal act,It was only a minor traffic offence.,,Advanced 2,Advanced
+adv-offset,offset,verb,/ˈɒfsɛt/,to balance one thing against another,Gains in one area offset losses in another.,,Advanced 2,Advanced
+adv-outbreak,outbreak,noun,/ˈaʊtbreɪk/,a sudden start of a disease or problem,There was an outbreak of measles.,,Advanced 2,Advanced
+adv-phenomenon,phenomenon,noun,/fɪnˈɒmɪnən/,a fact or event that can be observed,Migration is a worldwide phenomenon.,,Advanced 2,Advanced
+adv-premiere,premiere,noun,/prˌɛmiˈeə/,the first public performance of a film or play,Stars attended the film's premiere.,,Advanced 2,Advanced
+adv-prescription,prescription,noun,/prɪskrˈɪpʃən/,a doctor's written order for medicine,I need to collect my prescription.,,Advanced 2,Advanced
+adv-profound,profound,adjective,/prəfˈaʊnd/,very great or deeply felt,The war had a profound effect on the whole country.,,Advanced 2,Advanced
+adv-prosecution,prosecution,noun,/prˌɒsɪkjˈuːʃən/,the lawyers trying to prove someone guilty,The prosecution called its first witness.,,Advanced 2,Advanced
+adv-referendum,referendum,noun,/rˌɛfərˈɛndəm/,a vote by the people on a single issue,They held a referendum on independence.,,Advanced 2,Advanced
+adv-renowned,renowned,adjective,/rɪnˈaʊnd/,famous and admired,He is a renowned concert pianist.,,Advanced 2,Advanced
+adv-resign,resign,verb,/rɪzˈaɪn/,to officially leave a job,He resigned after the scandal.,,Advanced 2,Advanced
+adv-rhetoric,rhetoric,noun,/rˈɛtərˌɪk/,language designed to persuade or impress,The speech was full of empty rhetoric.,,Advanced 2,Advanced
+adv-robust,robust,adjective,/rəʊbˈʌst/,strong and unlikely to fail,The economy remains surprisingly robust.,,Advanced 2,Advanced
+adv-simulation,simulation,noun,/sˌɪmjʊlˈeɪʃən/,a computer model of a real situation,Pilots train on a flight simulation.,,Advanced 2,Advanced
+adv-sophisticated,sophisticated,adjective,/səfˈɪstɪkˌeɪtɪd/,complex and highly developed,The system uses sophisticated software.,,Advanced 2,Advanced
+adv-sprint,sprint,verb,/sprˈɪnt/,to run very fast for a short distance,He sprinted to catch the bus.,,Advanced 2,Advanced
+adv-static,static,adjective,/stˈætɪk/,not moving or changing,House prices have remained static for months.,,Advanced 2,Advanced
+adv-subtle,subtle,adjective,/sˈʌtəl/,not obvious; delicate,There is a subtle difference between the two words.,,Advanced 2,Advanced
+adv-surgeon,surgeon,noun,/sˈɜːdʒən/,a doctor who performs operations,She is a leading heart surgeon.,,Advanced 2,Advanced
+adv-tenure,tenure,noun,/tˈɛnjə/,the period of holding a job or office,"During her tenure, profits doubled.",,Advanced 2,Advanced
+adv-threshold,threshold,noun,/θrˈɛʃəʊld/,the level at which something starts to happen,Income above this threshold is taxed.,,Advanced 2,Advanced
+adv-vaccine,vaccine,noun,/væksˈiːn/,a substance that gives protection against a disease,Scientists developed a new vaccine.,,Advanced 2,Advanced
+adv-variable,variable,noun,/vˈeərɪəbəl/,a factor that can change and affect a result,Weather is an unpredictable variable in farming.,,Advanced 2,Advanced
+adv-velocity,velocity,noun,/vəlˈɒsɪti/,the speed of something moving in a direction,They measured the velocity of the particle.,,Advanced 2,Advanced
+adv-viable,viable,adjective,/vˈaɪəbəl/,able to work successfully,Solar power is now a viable alternative.,,Advanced 2,Advanced
+adv-wholesale,wholesale,adjective,/hˈəʊlseɪl/,relating to selling goods in large quantities to shops,They buy fruit at wholesale prices.,,Advanced 2,Advanced
+adv-wilderness,wilderness,noun,/wˈɪldənəs/,"a wild, uncultivated area of land",They hiked deep into the wilderness.,,Advanced 2,Advanced
+adv-yield,yield,verb,/jˈiːld/,to produce or provide something,The research yielded some surprising results.,,Advanced 2,Advanced
+adv-analogy,analogy,noun,/ənˈælədʒi/,a comparison between things that are similar in some way,He explained the heart by drawing an analogy with a pump.,,Advanced 3,Advanced
+adv-apparatus,apparatus,noun,/ˌæpərˈeɪtəs/,equipment used for a particular task,The laboratory apparatus was expensive.,,Advanced 3,Advanced
+adv-arbitrary,arbitrary,adjective,/ˈɑːbɪtrəri/,based on chance or personal whim rather than reason,The choice of winners seemed completely arbitrary.,,Advanced 3,Advanced
+adv-arrogant,arrogant,adjective,/ˈærəɡənt/,believing you are better or more important than others,He was too arrogant to ask for help.,,Advanced 3,Advanced
+adv-attribute,attribute,verb,/ˈætrɪbjˌuːt/,to say that something is the result of a particular thing,He attributes his success to hard work and luck.,,Advanced 3,Advanced
+adv-automation,automation,noun,/ˌɔːtəmˈeɪʃən/,the use of machines instead of people,Automation has changed the factory.,,Advanced 3,Advanced
+adv-autonomy,autonomy,noun,/ɔːtˈɒnəmi/,the right or ability to govern oneself,The region was granted greater autonomy.,,Advanced 3,Advanced
+adv-blunt,blunt,adjective,/blˈʌnt/,"very direct, in a way that may seem rude","To be blunt, your work isn't good enough.",,Advanced 3,Advanced
+adv-catalyst,catalyst,noun,/kˈætəlˌɪst/,an event or person that causes change,The scandal was a catalyst for reform.,,Advanced 3,Advanced
+adv-censorship,censorship,noun,/sˈɛnsəʃˌɪp/,the control of what may be published or said,The country has strict media censorship.,,Advanced 3,Advanced
+adv-clarify,clarify,verb,/klˈærɪfˌaɪ/,to make something clearer or easier to understand,Let me clarify what I meant.,,Advanced 3,Advanced
+adv-commodity,commodity,noun,/kəmˈɒdɪti/,a raw material or product that can be bought and sold,Clean water is becoming a precious commodity.,,Advanced 3,Advanced
+adv-confess,confess,verb,/kənfˈɛs/,to admit that you did something wrong,He finally confessed to the robbery.,,Advanced 3,Advanced
+adv-constitute,constitute,verb,/kˈɒnstɪtjˌuːt/,to be or be considered as something,Failure to reply may constitute a breach of contract.,,Advanced 3,Advanced
+adv-convey,convey,verb,/kənvˈeɪ/,to communicate a message or feeling,Her letter conveyed a deep sense of regret.,,Advanced 3,Advanced
+adv-correlation,correlation,noun,/kˌɒrɪlˈeɪʃən/,a connection between two or more things,Studies show a correlation between sleep and mood.,,Advanced 3,Advanced
+adv-crawl,crawl,verb,/krˈɔːl/,to move slowly on hands and knees,The baby crawled across the floor.,,Advanced 3,Advanced
+adv-critique,critique,noun,/krɪtˈiːk/,a detailed assessment of something,She wrote a sharp critique of the novel.,,Advanced 3,Advanced
+adv-critique-v,critique,verb,/krɪtˈiːk/,to review or assess something critically,Students critiqued each other's essays.,,Advanced 3,Advanced
+adv-curb,curb,verb,/kˈɜːb/,to control or limit something,New rules aim to curb public spending.,,Advanced 3,Advanced
+adv-despair,despair,noun,/dɪspˈeə/,the complete loss of hope,She was close to despair after the news.,,Advanced 3,Advanced
+adv-dilemma,dilemma,noun,/daɪlˈɛmə/,a difficult choice between two options,She faced the dilemma of staying or moving abroad.,,Advanced 3,Advanced
+adv-diplomacy,diplomacy,noun,/dɪplˈəʊməsi/,the managing of relations between countries,The crisis was resolved through diplomacy.,,Advanced 3,Advanced
+adv-discourse,discourse,noun,/dˈɪskɔːs/,serious spoken or written communication,The book studies political discourse.,,Advanced 3,Advanced
+adv-dividend,dividend,noun,/dˈɪvɪdˌɛnd/,a share of a company's profit paid to its owners,Shareholders received a small dividend.,,Advanced 3,Advanced
+adv-ecosystem,ecosystem,noun,/ˈiːkəʊsˌɪstəm/,a community of living things and their environment,The reef is a fragile ecosystem.,,Advanced 3,Advanced
+adv-empathy,empathy,noun,/ˈɛmpəθi/,the ability to share and understand another's feelings,She listened to me with real empathy.,,Advanced 3,Advanced
+adv-endangered,endangered,adjective,/ɛndˈeɪndʒəd/,at serious risk of dying out,Pandas are an endangered species.,,Advanced 3,Advanced
+adv-epidemic,epidemic,noun,/ˌɛpɪdˈɛmɪk/,a widespread outbreak of a disease,The city faced a flu epidemic.,,Advanced 3,Advanced
+adv-expenditure,expenditure,noun,/ɛkspˈɛndɪtʃə/,the amount of money that is spent,The council cut public expenditure.,,Advanced 3,Advanced
+adv-fatigue,fatigue,noun,/fətˈiːɡ/,extreme tiredness,She suffers from constant fatigue.,,Advanced 3,Advanced
+adv-feasible,feasible,adjective,/fˈiːzɪbəl/,able to be done successfully,Is it feasible to finish by Friday?,,Advanced 3,Advanced
+adv-felony,felony,noun,/fˈɛləni/,a serious crime,He was convicted of a felony.,,Advanced 3,Advanced
+adv-gesture,gesture,noun,/dʒˈɛstʃə/,a movement of the body to express meaning,She made a friendly gesture of welcome.,,Advanced 3,Advanced
+adv-greenhouse-gas,greenhouse gas,noun,/ɡrˈiːnhaʊs ɡˈæs/,a gas that traps heat in the atmosphere,Greenhouse gases are warming the planet.,,Advanced 3,Advanced
+adv-hierarchy,hierarchy,noun,/hˈaɪərɑːki/,a system in which people or things are ranked by importance,She rose quickly through the company hierarchy.,,Advanced 3,Advanced
+adv-hygiene,hygiene,noun,/hˈaɪdʒiːn/,practices that keep you clean and healthy,Good hygiene prevents infection.,,Advanced 3,Advanced
+adv-hypothesis,hypothesis,noun,/haɪpˈɒθəsˌɪs/,"an idea suggested as an explanation, to be tested",The experiment supported their hypothesis.,,Advanced 3,Advanced
+adv-immunity,immunity,noun,/ɪmjˈuːnɪti/,the body's ability to resist a disease,The illness gives you natural immunity.,,Advanced 3,Advanced
+adv-imply,imply,verb,/ɪmplˈaɪ/,to suggest something without saying it directly,Her silence seemed to imply agreement.,,Advanced 3,Advanced
+adv-incorporate,incorporate,verb,/ɪŋkˈɔːpərˌeɪt/,to include something as part of a larger whole,We incorporated readers' feedback into the design.,,Advanced 3,Advanced
+adv-infectious,infectious,adjective,/ɪnfˈɛkʃəs/,(of a disease) able to spread to others,The virus is highly infectious.,,Advanced 3,Advanced
+adv-inflammation,inflammation,noun,/ɪnflæmˈeɪʃən/,redness and swelling in part of the body,The cream reduces inflammation.,,Advanced 3,Advanced
+adv-inherent,inherent,adjective,/ɪnhˈiərənt/,"existing as a natural, permanent part of something",There are risks inherent in any investment.,,Advanced 3,Advanced
+adv-integrate,integrate,verb,/ˈɪntɪɡrˌeɪt/,to combine things so that they work together,The app integrates your calendar and email.,,Advanced 3,Advanced
+adv-liable,liable,adjective,/lˈaɪəbəl/,legally responsible for something,The driver is liable for the damage.,,Advanced 3,Advanced
+adv-manuscript,manuscript,noun,/mˈænjuːskrˌɪpt/,an author's original text before printing,She sent the manuscript to a publisher.,,Advanced 3,Advanced
+adv-marginal,marginal,adjective,/mˈɑːdʒɪnəl/,small and not important,There was only a marginal improvement.,,Advanced 3,Advanced
+adv-masterpiece,masterpiece,noun,/mˈæstəpˌiːs/,an outstanding work of art,The novel is regarded as a masterpiece.,,Advanced 3,Advanced
+adv-metabolism,metabolism,noun,/mətˈæbəlˌɪzəm/,the chemical processes that keep you alive,Exercise can speed up your metabolism.,,Advanced 3,Advanced
+adv-modify,modify,verb,/mˈɒdɪfˌaɪ/,to change something slightly to improve it,Engineers modified the design after the tests.,,Advanced 3,Advanced
+adv-notorious,notorious,adjective,/nəʊtˈɔːriəs/,famous for something bad,He is a notorious criminal.,,Advanced 3,Advanced
+adv-overwhelmed,overwhelmed,adjective,/ˌəʊvəwˈɛlmd/,feeling unable to cope with something,She felt overwhelmed by the amount of work.,,Advanced 3,Advanced
+adv-partisan,partisan,adjective,/pˈɑːtɪsən/,strongly supporting one side or party,The debate became bitterly partisan.,,Advanced 3,Advanced
+adv-persuade,persuade,verb,/pəswˈeɪd/,to make someone agree to do something,I persuaded her to stay a little longer.,,Advanced 3,Advanced
+adv-precedent,precedent,noun,/prˈɛsɪdənt/,an earlier action used as an example or rule,The ruling set a precedent for future cases.,,Advanced 3,Advanced
+adv-premise,premise,noun,/prˈɛmɪs/,an idea used as the basis for an argument,The whole argument rests on a false premise.,,Advanced 3,Advanced
+adv-prevalent,prevalent,adjective,/prˈɛvələnt/,common in a particular place or time,The belief was prevalent in the last century.,,Advanced 3,Advanced
+adv-prototype,prototype,noun,/prˈəʊtəʊtˌaɪp/,a first model built to test a design,They built a working prototype.,,Advanced 3,Advanced
+adv-recession,recession,noun,/rɪsˈɛʃən/,a period when the economy is weak,Many jobs were lost in the recession.,,Advanced 3,Advanced
+adv-recruit,recruit,verb,/rɪkrˈuːt/,to find new people to work for a company,We are recruiting three engineers.,,Advanced 3,Advanced
+adv-remedy,remedy,noun,/rˈɛmədi/,a cure or treatment for an illness,Honey is a traditional remedy for a cough.,,Advanced 3,Advanced
+adv-renewable,renewable,adjective,/rɪnjˈuːəbəl/,"able to be replaced naturally, so it never runs out",Wind is a renewable source of energy.,,Advanced 3,Advanced
+adv-rewarding,rewarding,adjective,/rɪwˈɔːdɪŋ/,giving satisfaction,Teaching can be a very rewarding career.,,Advanced 3,Advanced
+adv-sculpture,sculpture,noun,/skˈʌlptʃə/,art made by carving or shaping material,A bronze sculpture stood in the square.,,Advanced 3,Advanced
+adv-sincere,sincere,adjective,/sɪnsˈiə/,genuine and honest in what you feel or say,Please accept my sincere apologies.,,Advanced 3,Advanced
+adv-sovereignty,sovereignty,noun,/sˈɒvərˌɪnti/,a country's power to govern itself,The treaty respects national sovereignty.,,Advanced 3,Advanced
+adv-specimen,specimen,noun,/spˈɛsɪmən/,an example of something used for study,The lab tested a blood specimen.,,Advanced 3,Advanced
+adv-spontaneous,spontaneous,adjective,/spɒntˈeɪniəs/,"done naturally, without planning",There was a spontaneous burst of applause.,,Advanced 3,Advanced
+adv-stern,stern,adjective,/stˈɜːn/,serious and strict,The judge gave him a stern warning.,,Advanced 3,Advanced
+adv-subjective,subjective,adjective,/sʌbdʒˈɛktɪv/,based on personal feelings rather than facts,Beauty is a subjective matter.,,Advanced 3,Advanced
+adv-surplus,surplus,noun,/sˈɜːpləs/,an amount that is more than is needed,The country has a trade surplus.,,Advanced 3,Advanced
+adv-sustainability,sustainability,noun,/səstˌeɪnəbˈɪlɪti/,the ability to continue without harming nature,The company has a focus on sustainability.,,Advanced 3,Advanced
+adv-synthesis,synthesis,noun,/sˈɪnθəsˌɪs/,the combining of separate ideas into a whole,Her theory is a synthesis of several older ones.,,Advanced 3,Advanced
+adv-systematic,systematic,adjective,/sˌɪstəmˈætɪk/,done using a fixed and organised method,They made a systematic search of the building.,,Advanced 3,Advanced
+adv-testify,testify,verb,/tˈɛstɪfˌaɪ/,to give evidence in a court of law,He agreed to testify against his boss.,,Advanced 3,Advanced
+adv-thrive,thrive,verb,/θrˈaɪv/,to grow or do well,Small businesses thrive in this town.,,Advanced 3,Advanced
+adv-turnover,turnover,noun,/tˈɜːnəʊvə/,the total amount of money a business earns in a period,The company has an annual turnover of two million.,,Advanced 3,Advanced
+adv-unlawful,unlawful,adjective,/ʌnlˈɔːfəl/,not allowed by law,The court ruled the detention unlawful.,,Advanced 3,Advanced
+adv-vivid,vivid,adjective,/vˈɪvɪd/,"producing strong, clear images in the mind",She gave a vivid description of the city.,,Advanced 3,Advanced
+adv-volatile,volatile,adjective,/vˈɒlətˌaɪl/,likely to change suddenly; (of a substance) evaporating easily,The chemical is highly volatile.,,Advanced 3,Advanced
+adv-accelerate,accelerate,verb,/əksˈɛlərˌeɪt/,to go faster or make something go faster,The car accelerated sharply.,,Advanced 4,Advanced
+adv-acclaimed,acclaimed,adjective,/əklˈeɪmd/,praised publicly by many people,She is an acclaimed author.,,Advanced 4,Advanced
+adv-aesthetics,aesthetics,noun,/iːsθˈɛtɪks/,the study or appreciation of beauty,The design blends function and aesthetics.,,Advanced 4,Advanced
+adv-ambiguous,ambiguous,adjective,/æmbˈɪɡjuːəs/,open to more than one interpretation,His reply was deliberately ambiguous.,,Advanced 4,Advanced
+adv-assert,assert,verb,/əsˈɜːt/,to state something firmly,He asserted his innocence throughout.,,Advanced 4,Advanced
+adv-assertion,assertion,noun,/əsˈɜːʃən/,a confident and forceful statement,She repeated her assertion that the plan would work.,,Advanced 4,Advanced
+adv-authoritarian,authoritarian,adjective,/ˌɔːθɔːrɪtˈeəriən/,demanding strict obedience to authority,He ran the country in an authoritarian way.,,Advanced 4,Advanced
+adv-bandwidth,bandwidth,noun,/bˈændwɪdθ/,the amount of data a connection can carry,Video calls use a lot of bandwidth.,,Advanced 4,Advanced
+adv-benchmark,benchmark,noun,/bˈɛntʃmɑːk/,a standard used for judging or comparing,The exam sets a benchmark for schools nationwide.,,Advanced 4,Advanced
+adv-coherent,coherent,adjective,/kəʊhˈiərənt/,logical and clearly connected,"She gave a calm, coherent account of events.",,Advanced 4,Advanced
+adv-collateral,collateral,noun,/kəlˈætərəl/,property promised to a lender as security for a loan,They used their house as collateral.,,Advanced 4,Advanced
+adv-comprise,comprise,verb,/kəmprˈaɪz/,to consist of or be made up of,The committee comprises members from every department.,,Advanced 4,Advanced
+adv-conceptual,conceptual,adjective,/kənsˈɛptʃuːəl/,relating to ideas or principles,The plan is still at the conceptual stage.,,Advanced 4,Advanced
+adv-constituency,constituency,noun,/kənstˈɪtjuːənsi/,an area whose voters elect a representative,She represents a rural constituency.,,Advanced 4,Advanced
+adv-contagious,contagious,adjective,/kəntˈeɪdʒəs/,(of a disease) spread by contact,Chickenpox is highly contagious.,,Advanced 4,Advanced
+adv-contamination,contamination,noun,/kəntˌæmɪnˈeɪʃən/,the making of something impure or poisonous,They tested the water for contamination.,,Advanced 4,Advanced
+adv-convict,convict,verb,/kˈɒnvɪkt/,to officially decide that someone is guilty,She was convicted of theft.,,Advanced 4,Advanced
+adv-cumulative,cumulative,adjective,/kjˈuːmjʊlətˌɪv/,increasing gradually as more is added,Stress can have a cumulative effect on health.,,Advanced 4,Advanced
+adv-cynical,cynical,adjective,/sˈɪnɪkəl/,believing that people act only for selfish reasons,She has a cynical view of politicians.,,Advanced 4,Advanced
+adv-delegate,delegate,verb,/dˈɛlɪɡˌeɪt/,to give a task to someone else,Good managers know how to delegate.,,Advanced 4,Advanced
+adv-dictatorship,dictatorship,noun,/dɪktˈeɪtəʃˌɪp/,government by one leader with total power,The nation suffered under a dictatorship.,,Advanced 4,Advanced
+adv-differentiate,differentiate,verb,/dˌɪfərˈɛnʃɪˌeɪt/,to see or express the difference between things,Young children gradually learn to differentiate colours.,,Advanced 4,Advanced
+adv-dread,dread,noun,/drˈɛd/,great fear about something in the future,He felt a growing sense of dread.,,Advanced 4,Advanced
+adv-economical,economical,adjective,/ˌiːkənˈɒmɪkəl/,not wasteful; giving good value,This car is very economical to run.,,Advanced 4,Advanced
+adv-electorate,electorate,noun,/ɪlˈɛktərˌeɪt/,all the people who are able to vote,The electorate rejected the proposal.,,Advanced 4,Advanced
+adv-empirical,empirical,adjective,/ɛmpˈɪrɪkəl/,"based on observation or experiment, not theory",There is little empirical evidence for the claim.,,Advanced 4,Advanced
+adv-encryption,encryption,noun,/ɛŋkrˈɪpʃən/,the coding of data to keep it secret,The app uses strong encryption.,,Advanced 4,Advanced
+adv-equilibrium,equilibrium,noun,/ˌiːkwɪlˈɪbriəm/,a state of balance,The market slowly returned to equilibrium.,,Advanced 4,Advanced
+adv-erosion,erosion,noun,/ɪrˈəʊʒən/,the gradual wearing away of land,Soil erosion is a serious problem here.,,Advanced 4,Advanced
+adv-extinct,extinct,adjective,/ɛkstˈɪŋkt/,no longer existing,The dodo has been extinct for centuries.,,Advanced 4,Advanced
+adv-famine,famine,noun,/fˈæmɪn/,a severe shortage of food,Famine followed the long drought.,,Advanced 4,Advanced
+adv-fertile,fertile,adjective,/fˈɜːtaɪl/,(of land) able to produce good crops,"The valley has rich, fertile soil.",,Advanced 4,Advanced
+adv-fraudulent,fraudulent,adjective,/frˈɔːdjʊlənt/,done in order to deceive people for gain,He made fraudulent insurance claims.,,Advanced 4,Advanced
+adv-freelance,freelance,adjective,/frˈiːlæns/,working for different companies rather than one,She works as a freelance journalist.,,Advanced 4,Advanced
+adv-friction,friction,noun,/frˈɪkʃən/,the resistance when two surfaces rub together,Friction slows the moving parts.,,Advanced 4,Advanced
+adv-genome,genome,noun,/dʒˈiːnəʊm/,the complete set of genes in a living thing,Scientists mapped the human genome.,,Advanced 4,Advanced
+adv-glacier,glacier,noun,/ɡlˈeɪʃə/,a slow-moving mass of ice,The glacier is melting rapidly.,,Advanced 4,Advanced
+adv-govern,govern,verb,/ɡˈʌvən/,to officially control and run a country,The party has governed for a decade.,,Advanced 4,Advanced
+adv-harness,harness,verb,/hˈɑːnɪs/,to control and use natural forces or resources,We can harness solar energy.,,Advanced 4,Advanced
+adv-implication,implication,noun,/ˌɪmplɪkˈeɪʃən/,a likely result or effect of an action,Consider the long-term implications of the decision.,,Advanced 4,Advanced
+adv-interrupt,interrupt,verb,/ˈɪntərˌʌpt/,to stop someone while they are speaking,"Sorry to interrupt, but it's urgent.",,Advanced 4,Advanced
+adv-intervene,intervene,verb,/ˌɪntəvˈiːn/,to become involved in a situation to change it,Teachers intervened to stop the argument.,,Advanced 4,Advanced
+adv-lucrative,lucrative,adjective,/lˈuːkrətˌɪv/,producing a lot of money,She landed a lucrative contract abroad.,,Advanced 4,Advanced
+adv-malicious,malicious,adjective,/məlˈɪʃəs/,intending to harm others,The rumour was pure malicious gossip.,,Advanced 4,Advanced
+adv-molecule,molecule,noun,/mˈɒlɪkjˌuːl/,the smallest unit of a chemical substance,A water molecule has two hydrogen atoms.,,Advanced 4,Advanced
+adv-monarchy,monarchy,noun,/mˈɒnəki/,government headed by a king or queen,Britain is a constitutional monarchy.,,Advanced 4,Advanced
+adv-morale,morale,noun,/mərˈæl/,the level of confidence and enthusiasm in a group,Staff morale is high after the pay rise.,,Advanced 4,Advanced
+adv-muscular,muscular,adjective,/mˈʌskjʊlə/,having well-developed muscles,He had broad shoulders and muscular arms.,,Advanced 4,Advanced
+adv-nominal,nominal,adjective,/nˈɒmɪnəl/,very small; existing in name only,They let us use the hall for a nominal fee.,,Advanced 4,Advanced
+adv-nostalgia,nostalgia,noun,/nəstˈældʒə/,a sentimental longing for the past,A wave of nostalgia washed over her.,,Advanced 4,Advanced
+adv-obsolete,obsolete,adjective,/ˈɒbsəlˌiːt/,no longer used; out of date,The technology is now obsolete.,,Advanced 4,Advanced
+adv-organism,organism,noun,/ˈɔːɡənˌɪzəm/,a living thing,The pond is full of tiny organisms.,,Advanced 4,Advanced
+adv-outgoing,outgoing,adjective,/aʊtɡˈəʊɪŋ/,friendly and socially confident,Her outgoing nature makes her popular.,,Advanced 4,Advanced
+adv-pandemic,pandemic,noun,/pændˈɛmɪk/,a disease that spreads over a very wide area,The pandemic affected the whole world.,,Advanced 4,Advanced
+adv-paradigm,paradigm,noun,/pˈærədˌaɪm/,a typical model or example of something,The discovery led to a new paradigm in physics.,,Advanced 4,Advanced
+adv-paradox,paradox,noun,/pˈærədˌɒks/,a statement that seems to contradict itself but may be true,It is a paradox that we work to save time yet feel busier.,,Advanced 4,Advanced
+adv-parameter,parameter,noun,/pərˈæmɪtə/,a limit that controls how something is done,The team had to work within strict parameters.,,Advanced 4,Advanced
+adv-plausible,plausible,adjective,/plˈɔːzɪbəl/,seeming reasonable or likely to be true,He gave a plausible excuse for being late.,,Advanced 4,Advanced
+adv-portray,portray,verb,/pɔːtrˈeɪ/,to represent someone or something in art,The film portrays him sympathetically.,,Advanced 4,Advanced
+adv-protagonist,protagonist,noun,/prˈəʊtəɡənˌɪst/,the main character in a story,The protagonist tells the story herself.,,Advanced 4,Advanced
+adv-redundant2,redundant,adjective,/rɪdˈʌndənt/,not needed because it repeats something else,Cut any redundant words from your writing.,,Advanced 4,Advanced
+adv-rehearsal,rehearsal,noun,/rɪhˈɜːsəl/,a practice of a performance before it is given,The final rehearsal went smoothly.,,Advanced 4,Advanced
+adv-reinforce,reinforce,verb,/rˌiːɪnfˈɔːs/,to make something stronger,The news reinforced my belief that we should act now.,,Advanced 4,Advanced
+adv-resentment,resentment,noun,/rɪzˈɛntmənt/,bitter anger about being treated unfairly,He felt a growing resentment towards his boss.,,Advanced 4,Advanced
+adv-restless,restless,adjective,/rˈɛstləs/,unable to relax or stay still,"She spent a restless, sleepless night.",,Advanced 4,Advanced
+adv-rigorous,rigorous,adjective,/rˈɪɡərəs/,extremely careful and thorough,The drug went through rigorous testing.,,Advanced 4,Advanced
+adv-rugged,rugged,adjective,/rˈʌɡɪd/,(of a face) strong and rough in an attractive way,He had rugged good looks.,,Advanced 4,Advanced
+adv-ruthless,ruthless,adjective,/rˈuːθləs/,"determined to get what you want, without pity",He was a ruthless business rival.,,Advanced 4,Advanced
+adv-satire,satire,noun,/sˈætaɪə/,humour used to criticise people or ideas,The show is a biting political satire.,,Advanced 4,Advanced
+adv-subsidy,subsidy,noun,/sˈʌbsɪdi/,money given by a government to help an industry,Farmers receive generous subsidies.,,Advanced 4,Advanced
+adv-superficial,superficial,adjective,/sˈuːpəfˈɪʃəl/,not deep or thorough; on the surface only,His knowledge of the subject is rather superficial.,,Advanced 4,Advanced
+adv-sway,sway,verb,/swˈeɪ/,to move slowly from side to side,The dancers swayed gently to the music.,,Advanced 4,Advanced
+adv-trait,trait,noun,/trˈeɪt/,a particular quality in someone's character,Patience is a useful trait in a teacher.,,Advanced 4,Advanced
+adv-trajectory,trajectory,noun,/trədʒˈɛktəri/,the path something follows as it develops,The company is on an upward trajectory.,,Advanced 4,Advanced
+adv-undermine,undermine,verb,/ˌʌndəmˈaɪn/,to gradually weaken something,Constant criticism undermined her confidence.,,Advanced 4,Advanced
+adv-vacancy,vacancy,noun,/vˈeɪkənsi/,a job that is available,We have a vacancy for a designer.,,Advanced 4,Advanced
+adv-validity,validity,noun,/vælˈɪdɪti/,the quality of being based on truth or reason,Critics questioned the validity of the survey.,,Advanced 4,Advanced
+adv-versatile,versatile,adjective,/vˈɜːsətˌaɪl/,able to be used for many purposes; adaptable,A smartphone is a remarkably versatile tool.,,Advanced 4,Advanced
+adv-wander,wander,verb,/wˈɒndə/,to walk slowly with no fixed direction,We wandered around the old town for hours.,,Advanced 4,Advanced
+adv-wary,wary,adjective,/wˈeəri/,cautious about possible danger or problems,Be wary of deals that seem too good to be true.,,Advanced 4,Advanced
+adv-witty,witty,adjective,/wˈɪti/,clever and amusing with words,His witty remarks kept us all laughing.,,Advanced 4,Advanced
+adv-abolish,abolish,verb,/əbˈɒlɪʃ/,"to officially end a law, system, or practice",Slavery was abolished in the 19th century.,,Advanced 5,Advanced
+adv-accumulate,accumulate,verb,/əkjˈuːmjʊlˌeɪt/,to gradually gather or increase in amount,She accumulated great wealth over the years.,,Advanced 5,Advanced
+adv-alleviate,alleviate,verb,/əlˈiːvɪˌeɪt/,to make pain or a problem less severe,These pills alleviate the pain.,,Advanced 5,Advanced
+adv-anomaly,anomaly,noun,/ənˈɒməli/,something that is different from what is normal or expected,The figure looked like an anomaly in the data.,,Advanced 5,Advanced
+adv-anthology,anthology,noun,/ænθˈɒlədʒi/,a published collection of works,The poem appears in a famous anthology.,,Advanced 5,Advanced
+adv-appraisal,appraisal,noun,/əprˈeɪzəl/,a formal assessment of an employee's performance,I have my annual appraisal on Friday.,,Advanced 5,Advanced
+adv-apprenticeship,apprenticeship,noun,/əprˈɛntɪsʃˌɪp/,a period of training in a skilled job,He did a four-year apprenticeship.,,Advanced 5,Advanced
+adv-articulate,articulate,verb,/ɑːtˈɪkjʊlˌeɪt/,to express thoughts or feelings clearly,She articulated her concerns calmly.,,Advanced 5,Advanced
+adv-aspire,aspire,verb,/əspˈaɪə/,to strongly want to achieve something,She aspires to lead the company one day.,,Advanced 5,Advanced
+adv-audible,audible,adjective,/ˈɔːdɪbəl/,loud enough to be heard,Her voice was barely audible.,,Advanced 5,Advanced
+adv-austerity,austerity,noun,/ɔːstˈɛrɪti/,difficult economic conditions with reduced spending,The country endured years of austerity.,,Advanced 5,Advanced
+adv-benign,benign,adjective,/bɪnˈaɪn/,(of a tumour) not dangerous,"Fortunately, the growth was benign.",,Advanced 5,Advanced
+adv-bilingual,bilingual,adjective,/baɪlˈɪŋɡwəl/,able to speak two languages,Their children are bilingual.,,Advanced 5,Advanced
+adv-biodiversity,biodiversity,noun,/bˌaɪəʊdaɪvˈɜːsɪti/,the variety of living things in an area,Rainforests are rich in biodiversity.,,Advanced 5,Advanced
+adv-boast,boast,verb,/bˈəʊst/,to talk with too much pride about yourself,He boasted about his new car.,,Advanced 5,Advanced
+adv-bureaucracy,bureaucracy,noun,/bjʊərˈɒkrəsi/,complex official rules and procedures,Endless bureaucracy delayed the visa.,,Advanced 5,Advanced
+adv-candid,candid,adjective,/kˈændɪd/,"honest and direct, even about difficult things",She was refreshingly candid about her mistakes.,,Advanced 5,Advanced
+adv-charismatic,charismatic,adjective,/kˌærɪsmˈætɪk/,having strong personal charm that attracts others,The team was led by a charismatic young manager.,,Advanced 5,Advanced
+adv-choreography,choreography,noun,/kˌɔːrɪˈɒɡrəfi/,the arrangement of the steps in a dance,The show had stunning choreography.,,Advanced 5,Advanced
+adv-clumsy,clumsy,adjective,/klˈʌmzi/,moving awkwardly and likely to knock things over,He was too clumsy to be a waiter.,,Advanced 5,Advanced
+adv-collaborate,collaborate,verb,/kəlˈæbərˌeɪt/,to work together on a project,The two firms collaborated on the design.,,Advanced 5,Advanced
+adv-compassionate,compassionate,adjective,/kəmpˈæʃənət/,feeling sympathy for the suffering of others,The nurse was gentle and compassionate.,,Advanced 5,Advanced
+adv-compose,compose,verb,/kəmpˈəʊz/,to write a piece of music,She composed a symphony at twenty.,,Advanced 5,Advanced
+adv-concede,concede,verb,/kənsˈiːd/,"to admit that something is true, often unwillingly",She finally conceded that I was right.,,Advanced 5,Advanced
+adv-conceive,conceive,verb,/kənsˈiːv/,"to think of a new idea, plan, or design",The architect conceived a building shaped like a wave.,,Advanced 5,Advanced
+adv-concise,concise,adjective,/kənsˈaɪs/,giving a lot of information in few words,Please write a concise summary of the report.,,Advanced 5,Advanced
+adv-consolidate,consolidate,verb,/kənsˈɒlɪdˌeɪt/,"to combine several things into a single, stronger whole",The firm consolidated three offices into one.,,Advanced 5,Advanced
+adv-criterion,criterion,noun,/kraɪtˈiərɪən/,a standard by which something is judged,Price is just one criterion when choosing a supplier.,,Advanced 5,Advanced
+adv-culprit,culprit,noun,/kˈʌlprɪt/,the person responsible for a crime or problem,Police soon caught the culprit.,,Advanced 5,Advanced
+adv-depict,depict,verb,/dɪpˈɪkt/,to represent something in a picture or in words,The mural depicts the town as it looked a century ago.,,Advanced 5,Advanced
+adv-derive,derive,verb,/dɪrˈaɪv/,to get something from a source,She derives great satisfaction from her work.,,Advanced 5,Advanced
+adv-diagnose,diagnose,verb,/dˌaɪəɡnˈəʊz/,to identify an illness,Doctors diagnosed her with diabetes.,,Advanced 5,Advanced
+adv-dialect,dialect,noun,/dˈaɪəlɛkt/,a form of a language spoken in a region,She speaks a northern dialect.,,Advanced 5,Advanced
+adv-discreet,discreet,adjective,/dɪskrˈiːt/,careful to keep things private,Can I trust you to be discreet?,,Advanced 5,Advanced
+adv-dissolve,dissolve,verb,/dɪsˈɒlv/,to become part of a liquid,Salt dissolves quickly in warm water.,,Advanced 5,Advanced
+adv-dosage,dosage,noun,/dˈəʊsɪdʒ/,the amount of a medicine to be taken,Do not exceed the recommended dosage.,,Advanced 5,Advanced
+adv-expressive,expressive,adjective,/ɛksprˈɛsɪv/,showing feelings or thoughts clearly,She has very expressive eyes.,,Advanced 5,Advanced
+adv-flourish,flourish,verb,/flˈʌrɪʃ/,to grow or develop very well,Wildlife flourishes in the reserve.,,Advanced 5,Advanced
+adv-fluent,fluent,adjective,/flˈuːənt/,able to speak or write a language easily and well,He is fluent in three languages.,,Advanced 5,Advanced
+adv-fugitive,fugitive,noun,/fjˈuːdʒɪtˌɪv/,a person who is running away from the law,He lived for years as a fugitive.,,Advanced 5,Advanced
+adv-hereditary,hereditary,adjective,/hərˈɛdɪtəri/,passed from parents to their children,The condition is hereditary.,,Advanced 5,Advanced
+adv-implicit,implicit,adjective,/ɪmplˈɪsɪt/,suggested but not directly stated,There was an implicit warning in her words.,,Advanced 5,Advanced
+adv-intrinsic,intrinsic,adjective,/ɪntrˈɪnsɪk/,belonging naturally; essential,The intrinsic value of the painting is hard to measure.,,Advanced 5,Advanced
+adv-lavish,lavish,adjective,/lˈævɪʃ/,very generous or luxurious,They held a lavish wedding.,,Advanced 5,Advanced
+adv-limp,limp,verb,/lˈɪmp/,to walk unevenly because one leg is hurt,She limped off the pitch in pain.,,Advanced 5,Advanced
+adv-lush,lush,adjective,/lˈʌʃ/,"thick, green, and healthy with plants",The garden was lush after the rain.,,Advanced 5,Advanced
+adv-lyrical,lyrical,adjective,/lˈɪrɪkəl/,expressing emotion in a beautiful way,The novel is written in lyrical prose.,,Advanced 5,Advanced
+adv-mitigate,mitigate,verb,/mˈɪtɪɡˌeɪt/,to make something bad less severe,Planting trees can help mitigate flooding.,,Advanced 5,Advanced
+adv-mundane,mundane,adjective,/mʌndˈeɪn/,ordinary and dull,She was tired of the mundane office routine.,,Advanced 5,Advanced
+adv-nostalgic,nostalgic,adjective,/nəstˈældʒɪk/,fondly remembering the past,Old songs always make me nostalgic.,,Advanced 5,Advanced
+adv-oversee,oversee,verb,/ˌəʊvəsˈiː/,to watch and manage work to make sure it is done well,She oversees a team of twelve.,,Advanced 5,Advanced
+adv-persuasive,persuasive,adjective,/pəswˈeɪsɪv/,good at convincing people,She made a persuasive argument.,,Advanced 5,Advanced
+adv-petite,petite,adjective,/pətˈiːt/,(of a woman) small and slim in an attractive way,She was petite and elegant.,,Advanced 5,Advanced
+adv-plaintiff,plaintiff,noun,/plˈeɪntɪf/,the person who brings a case to court,The plaintiff sought damages.,,Advanced 5,Advanced
+adv-poised,poised,adjective,/pˈɔɪzd/,"calm, confident, and graceful",She looked poised and elegant on stage.,,Advanced 5,Advanced
+adv-pragmatic,pragmatic,adjective,/præɡmˈætɪk/,dealing with problems in a practical way,"We need a pragmatic solution, not a perfect one.",,Advanced 5,Advanced
+adv-prosecute,prosecute,verb,/prˈɒsɪkjˌuːt/,to officially accuse someone of a crime in court,Shoplifters will be prosecuted.,,Advanced 5,Advanced
+adv-provocative,provocative,adjective,/prəvˈɒkətˌɪv/,deliberately causing a strong reaction,The artist is known for provocative work.,,Advanced 5,Advanced
+adv-radiant,radiant,adjective,/rˈeɪdiənt/,glowing with health or happiness,She looked radiant on her wedding day.,,Advanced 5,Advanced
+adv-rationale,rationale,noun,/rˌæʃənˈæl/,the set of reasons behind a decision,Explain the rationale for changing the system.,,Advanced 5,Advanced
+adv-resilient,resilient,adjective,/rɪsˈɪliənt/,able to recover quickly from difficulties,Children are often remarkably resilient.,,Advanced 5,Advanced
+adv-sanction,sanction,noun,/sˈæŋkʃən/,an official penalty against a country,Trade sanctions were imposed on the regime.,,Advanced 5,Advanced
+adv-sewage,sewage,noun,/sˈuːɪdʒ/,waste water and matter carried from homes,Untreated sewage flowed into the river.,,Advanced 5,Advanced
+adv-shuffle,shuffle,verb,/ʃˈʌfəl/,to walk slowly without lifting your feet properly,The old man shuffled to the door.,,Advanced 5,Advanced
+adv-slang,slang,noun,/slˈæŋ/,very informal words and expressions,Teenagers use a lot of slang.,,Advanced 5,Advanced
+adv-smuggling,smuggling,noun,/smˈʌɡlɪŋ/,taking goods illegally across borders,They were involved in drug smuggling.,,Advanced 5,Advanced
+adv-solvent,solvent,adjective,/sˈɒlvənt/,having enough money to pay your debts,The company is solvent again.,,Advanced 5,Advanced
+adv-sterile,sterile,adjective,/stˈɛraɪl/,completely clean and free from germs,The nurse used a sterile needle.,,Advanced 5,Advanced
+adv-stout,stout,adjective,/stˈaʊt/,rather fat and heavy,"A stout, cheerful man served us.",,Advanced 5,Advanced
+adv-stride,stride,verb,/strˈaɪd/,"to walk with long, confident steps",He strode across the room to greet us.,,Advanced 5,Advanced
+adv-stroll,stroll,verb,/strˈəʊl/,"to walk in a slow, relaxed way",They strolled along the beach at sunset.,,Advanced 5,Advanced
+adv-stumble,stumble,verb,/stˈʌmbəl/,to almost fall while walking,She stumbled over a loose stone.,,Advanced 5,Advanced
+adv-subordinate,subordinate,noun,/sʌbˈɔːdɪnət/,a person of lower rank at work,He treats his subordinates with respect.,,Advanced 5,Advanced
+adv-tedious,tedious,adjective,/tˈiːdiəs/,boring and repetitive,Data entry is a tedious task.,,Advanced 5,Advanced
+adv-tentative,tentative,adjective,/tˈɛntətˌɪv/,not certain or fixed; provisional,We have reached a tentative agreement.,,Advanced 5,Advanced
+adv-timeless,timeless,adjective,/tˈaɪmləs/,not affected by the passing of time,It is a timeless classic.,,Advanced 5,Advanced
+adv-turmoil,turmoil,noun,/tˈɜːmɔɪl/,a state of great confusion or worry,Her mind was in turmoil.,,Advanced 5,Advanced
+adv-uneasy,uneasy,adjective,/ʌnˈiːzi/,anxious or uncomfortable,There was an uneasy silence in the room.,,Advanced 5,Advanced
+adv-validate,validate,verb,/vˈælɪdˌeɪt/,to prove that something is true or correct,Further trials validated the earlier findings.,,Advanced 5,Advanced
+adv-wellbeing,wellbeing,noun,/wˈɛlbiːɪŋ/,the state of being healthy and happy,The company cares about staff wellbeing.,,Advanced 5,Advanced
+adv-workload,workload,noun,/wˈɜːkləʊd/,the amount of work to be done,I have a heavy workload this month.,,Advanced 5,Advanced
+adv-acclaim,acclaim,noun,/əklˈeɪm/,enthusiastic public praise,The film won critical acclaim.,,Advanced 6,Advanced
+adv-acclaim-v,acclaim,verb,/əklˈeɪm/,to praise someone or something publicly,Critics acclaimed her performance.,,Advanced 6,Advanced
+adv-affluent,affluent,adjective,/ˈæfluːənt/,having plenty of money; wealthy,They live in an affluent suburb.,,Advanced 6,Advanced
+adv-agitated,agitated,adjective,/ˈædʒɪtˌeɪtɪd/,"nervous, worried, and unable to relax",He became agitated when questioned.,,Advanced 6,Advanced
+adv-allocate,allocate,verb,/ˈæləkˌeɪt/,to give something to someone as their share for a purpose,The council allocated funds to rural schools.,,Advanced 6,Advanced
+adv-ambiguity,ambiguity,noun,/ˌæmbɪɡjˈuːɪti/,the quality of having more than one possible meaning,There is some ambiguity in the wording of the rule.,,Advanced 6,Advanced
+adv-anguish,anguish,noun,/ˈæŋɡwɪʃ/,severe mental or physical suffering,the anguish of losing a child.,,Advanced 6,Advanced
+adv-apathy,apathy,noun,/ˈæpəθi/,a lack of interest or energy,There is widespread apathy towards recycling.,,Advanced 6,Advanced
+adv-arid,arid,adjective,/ˈærɪd/,"very dry, with little rain",Few plants survive in the arid desert.,,Advanced 6,Advanced
+adv-ascertain,ascertain,verb,/ˌæsətˈeɪn/,to discover something for certain,Police are still trying to ascertain the cause of the fire.,,Advanced 6,Advanced
+adv-augment,augment,verb,/ɔːɡmˈɛnt/,to increase the size or value of something by adding to it,She augments her salary by teaching evening classes.,,Advanced 6,Advanced
+adv-avant-garde,avant-garde,adjective,/ˈævəntɡˈɑːd/,very modern and experimental,The gallery shows avant-garde art.,,Advanced 6,Advanced
+adv-backlog,backlog,noun,/bˈæklɒɡ/,an amount of work still waiting to be done,We have a backlog of orders to clear.,,Advanced 6,Advanced
+adv-barren,barren,adjective,/bˈærən/,(of land) unable to produce plants,Nothing grows on the barren hillside.,,Advanced 6,Advanced
+adv-benevolent,benevolent,adjective,/bənˈɛvələnt/,kind and generous,He was a benevolent old gentleman.,,Advanced 6,Advanced
+adv-bribery,bribery,noun,/brˈaɪbəri/,giving money to influence someone dishonestly,The official was jailed for bribery.,,Advanced 6,Advanced
+adv-conscientious,conscientious,adjective,/kˌɒnsɪˈɛnʃəs/,careful to do things well and thoroughly,"A conscientious worker, she checks every detail.",,Advanced 6,Advanced
+adv-conserve,conserve,verb,/kənsˈɜːv/,to protect something and use it carefully,Please conserve water during summer.,,Advanced 6,Advanced
+adv-constraint,constraint,noun,/kənstrˈeɪnt/,something that limits your freedom to act,Budget constraints forced us to delay the launch.,,Advanced 6,Advanced
+adv-contradict,contradict,verb,/kˌɒntrədˈɪkt/,to say the opposite of what someone said,The two reports contradict each other.,,Advanced 6,Advanced
+adv-courteous,courteous,adjective,/kˈɜːtiəs/,polite and respectful,The staff were unfailingly courteous.,,Advanced 6,Advanced
+adv-deforestation,deforestation,noun,/diːfˌɒrɪstˈeɪʃən/,the clearing of forests,Deforestation threatens many species.,,Advanced 6,Advanced
+adv-degrade,degrade,verb,/dɪɡrˈeɪd/,to damage the quality of something,Overfarming degrades the land.,,Advanced 6,Advanced
+adv-denote,denote,verb,/dɪnˈəʊt/,to be a sign of something; to mean,"On this map, green denotes forest.",,Advanced 6,Advanced
+adv-depreciation,depreciation,noun,/dɪprˌiːʃɪˈeɪʃən/,a fall in the value of something over time,The depreciation of the currency hurt imports.,,Advanced 6,Advanced
+adv-detain,detain,verb,/dɪtˈeɪn/,to keep someone in official custody,Police detained two suspects.,,Advanced 6,Advanced
+adv-diligent,diligent,adjective,/dˈɪlɪdʒənt/,hard-working and careful,His diligent research finally paid off.,,Advanced 6,Advanced
+adv-discern,discern,verb,/dɪsˈɜːn/,to notice or understand something that is not obvious,It was hard to discern any pattern in the results.,,Advanced 6,Advanced
+adv-discrepancy,discrepancy,noun,/dɪskrˈɛpənsi/,a difference between things that should match,There was a discrepancy between the two accounts.,,Advanced 6,Advanced
+adv-ecstatic,ecstatic,adjective,/ɛkstˈætɪk/,extremely happy,The fans were ecstatic at the win.,,Advanced 6,Advanced
+adv-eloquent,eloquent,adjective,/ˈɛləkwənt/,"able to speak or write in a fluent, persuasive way",She gave an eloquent speech in his defence.,,Advanced 6,Advanced
+adv-emit,emit,verb,/ɪmˈɪt/,"to send out gas, heat, light, or sound",The plant emits thick smoke.,,Advanced 6,Advanced
+adv-encompass,encompass,verb,/ɛŋkˈʌmpəs/,to include a wide range of things,"The course encompasses history, art, and politics.",,Advanced 6,Advanced
+adv-endanger,endanger,verb,/ɛndˈeɪndʒə/,to put someone or something in danger,Pollution endangers marine wildlife.,,Advanced 6,Advanced
+adv-entail,entail,verb,/ɛntˈeɪl/,to involve something as a necessary part,"Running a shop entails long, unsociable hours.",,Advanced 6,Advanced
+adv-euphoria,euphoria,noun,/juːfˈɔːriə/,a feeling of intense happiness,There was a mood of euphoria after the win.,,Advanced 6,Advanced
+adv-evoke,evoke,verb,/ɪvˈəʊk/,to bring a memory or feeling into the mind,The song evoked memories of her childhood.,,Advanced 6,Advanced
+adv-exert,exert,verb,/ɛɡzˈɜːt/,"to use influence, effort, or force",Parents exert a strong influence on young children.,,Advanced 6,Advanced
+adv-extortion,extortion,noun,/ɛkstˈɔːʃən/,getting money from someone by using threats,The gang was charged with extortion.,,Advanced 6,Advanced
+adv-flushed,flushed,adjective,/flˈʌʃt/,red in the face,She was flushed with excitement.,,Advanced 6,Advanced
+adv-formulate,formulate,verb,/fˈɔːmjʊlˌeɪt/,to express an idea or plan clearly and carefully,The team formulated a detailed recovery plan.,,Advanced 6,Advanced
+adv-frail,frail,adjective,/frˈeɪl/,"weak and delicate, often because of age","Her frail, elderly mother needs constant care.",,Advanced 6,Advanced
+adv-hectic,hectic,adjective,/hˈɛktɪk/,very busy and fast,I have a hectic schedule this week.,,Advanced 6,Advanced
+adv-hinder,hinder,verb,/hˈɪndə/,to make it difficult for something to happen,Heavy snow hindered the rescue effort.,,Advanced 6,Advanced
+adv-hoard,hoard,verb,/hˈɔːd/,"to collect and store large amounts, often secretly",People began to hoard food and fuel.,,Advanced 6,Advanced
+adv-holistic,holistic,adjective,/həlˈɪstɪk/,dealing with the whole of something rather than parts,The clinic takes a holistic approach to health.,,Advanced 6,Advanced
+adv-immaculate,immaculate,adjective,/ɪmˈækjʊlət/,perfectly clean and tidy,He wore an immaculate white suit.,,Advanced 6,Advanced
+adv-immersive,immersive,adjective,/ɪmˈɜːsɪv/,deeply involving and surrounding you,The exhibition offers an immersive experience.,,Advanced 6,Advanced
+adv-impartial,impartial,adjective,/ɪmpˈɑːʃəl/,fair and not favouring one side,A judge must remain impartial.,,Advanced 6,Advanced
+adv-impulsive,impulsive,adjective,/ɪmpˈʌlsɪv/,acting suddenly without thinking first,Buying the car was an impulsive decision.,,Advanced 6,Advanced
+adv-inference,inference,noun,/ˈɪnfərəns/,a conclusion reached from evidence,We can draw a clear inference from these figures.,,Advanced 6,Advanced
+adv-inhale,inhale,verb,/ɪnhˈeɪl/,to breathe in,Inhale slowly and deeply.,,Advanced 6,Advanced
+adv-jargon,jargon,noun,/dʒˈɑːɡən/,special words used by a particular group,The manual is full of technical jargon.,,Advanced 6,Advanced
+adv-landfill,landfill,noun,/lˈændfɪl/,a place where waste is buried in the ground,Most of the waste goes to landfill.,,Advanced 6,Advanced
+adv-malfunction,malfunction,noun,/mˌælfˈʌŋkʃən/,a failure to work properly,A software malfunction caused the delay.,,Advanced 6,Advanced
+adv-malfunction-v,malfunction,verb,/mˌælfˈʌŋkʃən/,to fail to work properly,The sensor malfunctioned during the test.,,Advanced 6,Advanced
+adv-malignant,malignant,adjective,/məlˈɪɡnənt/,(of a tumour) likely to spread and dangerous,The tumour was found to be malignant.,,Advanced 6,Advanced
+adv-meek,meek,adjective,/mˈiːk/,"quiet, gentle, and unwilling to argue",She was too meek to complain about the noise.,,Advanced 6,Advanced
+adv-melancholy,melancholy,noun,/mˈɛləŋkˌɒli/,"a thoughtful, gentle sadness",An air of melancholy hung over the place.,,Advanced 6,Advanced
+adv-meticulous,meticulous,adjective,/mɛtˈɪkjʊləs/,very careful and precise about detail,She kept meticulous records of every payment.,,Advanced 6,Advanced
+adv-microscopic,microscopic,adjective,/mˌaɪkrəskˈɒpɪk/,too small to see without a microscope,The water contained microscopic organisms.,,Advanced 6,Advanced
+adv-negligible,negligible,adjective,/nˈɛɡlɪdʒəbəl/,too small to be important,The cost difference is negligible.,,Advanced 6,Advanced
+adv-nuanced,nuanced,adjective,/njˈuːənst/,showing subtle differences and detail,She gave a nuanced performance.,,Advanced 6,Advanced
+adv-overt,overt,adjective,/əʊvˈɜːt/,done or shown openly,There was no overt sign of trouble.,,Advanced 6,Advanced
+adv-perjury,perjury,noun,/pˈɜːdʒəri/,the crime of lying while under oath in court,She was charged with perjury.,,Advanced 6,Advanced
+adv-pesticide,pesticide,noun,/pˈɛstɪsˌaɪd/,a chemical used to kill pests,There were pesticide traces on the fruit.,,Advanced 6,Advanced
+adv-poignant,poignant,adjective,/pˈɔɪnjənt/,causing a sharp feeling of sadness,It was a poignant farewell scene.,,Advanced 6,Advanced
+adv-proficient,proficient,adjective,/prəfˈɪʃənt/,skilled and experienced,He is proficient in three languages.,,Advanced 6,Advanced
+adv-rebellious,rebellious,adjective,/rɪbˈɛliəs/,resisting authority or control,He was a rebellious teenager.,,Advanced 6,Advanced
+adv-recycle,recycle,verb,/rɪsˈaɪkəl/,to treat waste so it can be used again,"We recycle glass, paper, and plastic.",,Advanced 6,Advanced
+adv-redundancy,redundancy,noun,/rɪdˈʌndənsi/,the loss of a job because it is no longer needed,He faced redundancy when the plant closed.,,Advanced 6,Advanced
+adv-relapse,relapse,noun,/rɪlˈæps/,a return of an illness after improvement,She suffered a relapse after a week.,,Advanced 6,Advanced
+adv-remuneration,remuneration,noun,/rɪmjˌuːnərˈeɪʃən/,payment for work,The post offers a generous remuneration package.,,Advanced 6,Advanced
+adv-serene,serene,adjective,/sərˈiːn/,calm and peaceful,She gave a serene smile.,,Advanced 6,Advanced
+adv-serenity,serenity,noun,/sərˈɛnɪti/,the state of being calm and peaceful,I love the serenity of the mountains.,,Advanced 6,Advanced
+adv-smug,smug,adjective,/smˈʌɡ/,too pleased with yourself in an annoying way,He had a smug expression on his face.,,Advanced 6,Advanced
+adv-supervise,supervise,verb,/sˈuːpəvˌaɪz/,to watch over a person or activity to keep it on track,A qualified nurse supervises the ward.,,Advanced 6,Advanced
+adv-temperate,temperate,adjective,/tˈɛmpərət/,"(of climate) mild, without extremes",Britain has a temperate climate.,,Advanced 6,Advanced
+adv-timid,timid,adjective,/tˈɪmɪd/,shy and easily frightened,He was a timid little boy.,,Advanced 6,Advanced
+adv-vandalism,vandalism,noun,/vˈændəlˌɪzəm/,deliberate damage to property,The bus shelter was wrecked by vandalism.,,Advanced 6,Advanced
+adv-whine,whine,verb,/wˈaɪn/,"to complain in an annoying, childish way",Stop whining and get on with it.,,Advanced 6,Advanced
+adv-acquittal,acquittal,noun,/əkwˈɪtəl/,a court decision that someone is not guilty,The jury's acquittal surprised everyone.,,Advanced 7,Advanced
+adv-alibi,alibi,noun,/ˈælɪbˌaɪ/,evidence that you were elsewhere when a crime happened,He had a solid alibi for that night.,,Advanced 7,Advanced
+adv-allege,allege,verb,/əlˈɛdʒ/,to claim something without proving it,They allege that he took bribes.,,Advanced 7,Advanced
+adv-anaesthetic,anaesthetic,noun,/ˌænəsθˈɛtɪk/,a drug that stops you feeling pain,The dentist gave me a local anaesthetic.,,Advanced 7,Advanced
+adv-apprehend,apprehend,verb,/ˌæprɪhˈɛnd/,to arrest someone,The thief was apprehended nearby.,,Advanced 7,Advanced
+adv-apprehensive,apprehensive,adjective,/ˌæprɪhˈɛnsɪv/,worried that something bad may happen,She felt apprehensive before the results.,,Advanced 7,Advanced
+adv-arrears,arrears,noun,/ərˈiəz/,money that is owed and should have been paid,They fell into rent arrears.,,Advanced 7,Advanced
+adv-assertive,assertive,adjective,/əsˈɜːtɪv/,confident and direct in saying what you want,Being assertive is not the same as being rude.,,Advanced 7,Advanced
+adv-audacious,audacious,adjective,/ɔːdˈeɪʃəs/,showing a willingness to take bold risks,They had an audacious plan to cross the desert.,,Advanced 7,Advanced
+adv-automate,automate,verb,/ˈɔːtəmˌeɪt/,to make a process operate by machine,They automated the whole production line.,,Advanced 7,Advanced
+adv-bewildered,bewildered,adjective,/bɪwˈɪldəd/,very confused,He looked bewildered by the instructions.,,Advanced 7,Advanced
+adv-caricature,caricature,noun,/kˈærɪkətʃˌʊə/,a drawing that exaggerates someone's features,The cartoon was a caricature of the mayor.,,Advanced 7,Advanced
+adv-coherence,coherence,noun,/kəʊhˈiərəns/,the quality of being logical and well organised,The essay lacks coherence and jumps between ideas.,,Advanced 7,Advanced
+adv-colloquial,colloquial,adjective,/kəlˈəʊkwɪəl/,"used in ordinary, informal conversation",The phrase is fairly colloquial.,,Advanced 7,Advanced
+adv-complacent,complacent,adjective,/kəmplˈeɪsənt/,too satisfied with yourself to try harder,The team grew complacent after winning.,,Advanced 7,Advanced
+adv-composure,composure,noun,/kəmpˈəʊʒə/,the state of being calm and in control,She kept her composure under pressure.,,Advanced 7,Advanced
+adv-connotation,connotation,noun,/kɒnətˈeɪʃən/,an idea or feeling that a word suggests,The word has negative connotations.,,Advanced 7,Advanced
+adv-contentment,contentment,noun,/kəntˈɛntmənt/,a state of quiet happiness and satisfaction,She felt a deep sense of contentment.,,Advanced 7,Advanced
+adv-debilitating,debilitating,adjective,/dɪbˈɪlɪtˌeɪtɪŋ/,making you very weak,It is a painful and debilitating illness.,,Advanced 7,Advanced
+adv-destitute,destitute,adjective,/dˈɛstɪtjˌuːt/,"extremely poor, with no money or home",The war left thousands destitute.,,Advanced 7,Advanced
+adv-devise,devise,verb,/dɪvˈaɪz/,"to invent a plan, system, or method",They devised a clever way to cut waiting times.,,Advanced 7,Advanced
+adv-disillusioned,disillusioned,adjective,/dɪsɪlˈuːʒənd/,disappointed after discovering something is not as good as you believed,Many voters are disillusioned with politics.,,Advanced 7,Advanced
+adv-disseminate,disseminate,verb,/dɪsˈɛmɪnˌeɪt/,to spread information widely,The charity disseminates advice through local clinics.,,Advanced 7,Advanced
+adv-distort,distort,verb,/dɪstˈɔːt/,to change something so that it becomes false or misleading,The article distorts what the minister actually said.,,Advanced 7,Advanced
+adv-elated,elated,adjective,/ɪlˈeɪtɪd/,very happy and excited,He was elated by the good news.,,Advanced 7,Advanced
+adv-elicit,elicit,verb,/ɪlˈɪsɪt/,to get a reaction or answer from someone,The joke elicited a roar of laughter.,,Advanced 7,Advanced
+adv-embody,embody,verb,/ɛmbˈɒdi/,to be a clear example or expression of an idea,She embodies everything the company stands for.,,Advanced 7,Advanced
+adv-emphasise,emphasise,verb,/ˈɛmfəsˌaɪz/,to give special importance to something,He emphasised the need for caution.,,Advanced 7,Advanced
+adv-encode,encode,verb,/ɛŋkˈəʊd/,to convert information into a coded form,The message is encoded for security.,,Advanced 7,Advanced
+adv-evaporate,evaporate,verb,/ɪvˈæpərˌeɪt/,to change from liquid into gas,The water slowly evaporated.,,Advanced 7,Advanced
+adv-evocative,evocative,adjective,/ɪvˈɒkətˌɪv/,bringing strong images or feelings to mind,The music is wonderfully evocative.,,Advanced 7,Advanced
+adv-exaggerate,exaggerate,verb,/ɛɡzˈædʒərˌeɪt/,to make something seem larger or worse than it is,Don't exaggerate; it wasn't that bad.,,Advanced 7,Advanced
+adv-exasperated,exasperated,adjective,/ɛɡzˈæspərˌeɪtɪd/,very annoyed and frustrated,She was exasperated by the constant delays.,,Advanced 7,Advanced
+adv-exorbitant,exorbitant,adjective,/ɛɡzˈɔːbɪtənt/,much too expensive,They charge exorbitant rents.,,Advanced 7,Advanced
+adv-fluctuate,fluctuate,verb,/flˈʌktʃuːˌeɪt/,to change frequently in level or amount,Share prices fluctuate daily.,,Advanced 7,Advanced
+adv-fluency,fluency,noun,/flˈuːənsi/,the ability to speak or write smoothly and easily,She has real fluency in Spanish.,,Advanced 7,Advanced
+adv-forgery,forgery,noun,/fˈɔːdʒəri/,the crime of copying something to deceive people,She was arrested for forgery.,,Advanced 7,Advanced
+adv-fraught,fraught,adjective,/frˈɔːt/,full of anxiety or tension,There was a fraught atmosphere backstage.,,Advanced 7,Advanced
+adv-frugal,frugal,adjective,/frˈuːɡəl/,careful with money; not wasteful,His frugal habits helped him save a fortune.,,Advanced 7,Advanced
+adv-gaunt,gaunt,adjective,/ɡˈɔːnt/,"thin and bony, especially from illness or worry",Illness had left his face gaunt and tired.,,Advanced 7,Advanced
+adv-gullible,gullible,adjective,/ɡˈʌlɪbəl/,easily tricked because of being too trusting,Scammers deliberately target gullible people.,,Advanced 7,Advanced
+adv-haggard,haggard,adjective,/hˈæɡəd/,looking tired and ill,She looked haggard after the sleepless night.,,Advanced 7,Advanced
+adv-improvisation,improvisation,noun,/ˌɪmprəvaɪzˈeɪʃən/,creating or performing without preparation,Jazz relies heavily on improvisation.,,Advanced 7,Advanced
+adv-improvise,improvise,verb,/ˈɪmprəvˌaɪz/,to perform or make something without preparation,The actors improvised the whole scene.,,Advanced 7,Advanced
+adv-incoherent,incoherent,adjective,/ɪŋkəʊhˈiərənt/,not logical or clearly expressed,"He gave an incoherent, rambling reply.",,Advanced 7,Advanced
+adv-incriminating,incriminating,adjective,/ɪŋkrˈɪmɪnˌeɪtɪŋ/,suggesting that someone is guilty of a crime,Police found incriminating evidence.,,Advanced 7,Advanced
+adv-infer,infer,verb,/ɪnfˈɜː/,to form an opinion from evidence,From his tone I inferred that he was disappointed.,,Advanced 7,Advanced
+adv-inquisitive,inquisitive,adjective,/ɪŋkwˈɪzɪtˌɪv/,eager to learn or know things,A good scientist has an inquisitive mind.,,Advanced 7,Advanced
+adv-instalment,instalment,noun,/ɪnstˈɔːlmənt/,one of several regular payments,You can pay in monthly instalments.,,Advanced 7,Advanced
+adv-legislate,legislate,verb,/lˈɛdʒɪslˌeɪt/,to make laws,Parliament legislated against smoking indoors.,,Advanced 7,Advanced
+adv-lenient,lenient,adjective,/lˈiːnɪənt/,not strict; merciful in punishment,The judge gave a lenient sentence.,,Advanced 7,Advanced
+adv-melodramatic,melodramatic,adjective,/mˌɛlədrəmˈætɪk/,exaggerated and overly emotional,The ending was a bit melodramatic.,,Advanced 7,Advanced
+adv-mumble,mumble,verb,/mˈʌmbəl/,to speak quietly and unclearly,He mumbled an apology and left.,,Advanced 7,Advanced
+adv-murmur,murmur,verb,/mˈɜːmə/,to speak very softly,She murmured a reply in his ear.,,Advanced 7,Advanced
+adv-nimble,nimble,adjective,/nˈɪmbəl/,quick and light in movement,Her nimble fingers tied the knot in seconds.,,Advanced 7,Advanced
+adv-nuance,nuance,noun,/njˈuːəns/,a very slight difference in meaning or feeling,She caught every nuance of his expression.,,Advanced 7,Advanced
+adv-nutritious,nutritious,adjective,/njuːtrˈɪʃəs/,full of the substances that keep you healthy,Vegetables are cheap and nutritious.,,Advanced 7,Advanced
+adv-outsource,outsource,verb,/aʊtsˈɔːs/,to pay another company to do work for you,They outsource their IT support.,,Advanced 7,Advanced
+adv-perceptive,perceptive,adjective,/pəsˈɛptɪv/,quick to notice and understand things,A perceptive teacher spots problems early.,,Advanced 7,Advanced
+adv-perk,perk,noun,/pˈɜːk/,an extra benefit from a job,Free travel is a perk of the job.,,Advanced 7,Advanced
+adv-placid,placid,adjective,/plˈæsɪd/,calm and not easily upset,"He was a placid, good-natured baby.",,Advanced 7,Advanced
+adv-pretentious,pretentious,adjective,/prɪtˈɛnʃəs/,trying to seem more important or clever than you are,The review called the film pretentious.,,Advanced 7,Advanced
+adv-proponent,proponent,noun,/prəpˈəʊnənt/,a person who argues in favour of something,She is a leading proponent of electric transport.,,Advanced 7,Advanced
+adv-proverb,proverb,noun,/prˈɒvɜːb/,"a short, well-known wise saying","As the proverb says, look before you leap.",,Advanced 7,Advanced
+adv-ratify,ratify,verb,/rˈætɪfˌaɪ/,to make an agreement official by formal approval,All member states ratified the treaty.,,Advanced 7,Advanced
+adv-rebuke,rebuke,verb,/rɪbjˈuːk/,to speak angrily to someone for doing wrong,The teacher rebuked him sharply.,,Advanced 7,Advanced
+adv-rehabilitate,rehabilitate,verb,/rɪhəbˈɪlɪtˌeɪt/,to restore someone to health or normal life,The centre helps rehabilitate patients.,,Advanced 7,Advanced
+adv-reimburse,reimburse,verb,/rˌiːɪmbˈɜːs/,to pay back money that someone has spent,The company will reimburse your travel costs.,,Advanced 7,Advanced
+adv-reiterate,reiterate,verb,/rˌiːˈɪtərˌeɪt/,to repeat something for emphasis,He reiterated the safety warning.,,Advanced 7,Advanced
+adv-replenish,replenish,verb,/rɪplˈɛnɪʃ/,to fill something up again,Heavy rain replenished the reservoir.,,Advanced 7,Advanced
+adv-salient,salient,adjective,/sˈeɪliənt/,most noticeable or important,She summarised the salient points of the plan.,,Advanced 7,Advanced
+adv-sedentary,sedentary,adjective,/sˈɛdəntəri/,involving much sitting; not active,A sedentary lifestyle can harm your health.,,Advanced 7,Advanced
+adv-stingy,stingy,adjective,/stˈɪndʒi/,unwilling to spend or give money,He is too stingy to leave a tip.,,Advanced 7,Advanced
+adv-streamline,streamline,verb,/strˈiːmlaɪn/,to make a process simpler and more efficient,We streamlined the ordering system.,,Advanced 7,Advanced
+adv-strut,strut,verb,/strˈʌt/,"to walk proudly, trying to look important",He strutted onto the stage.,,Advanced 7,Advanced
+adv-succumb,succumb,verb,/səkˈʌm/,to die from or give in to something,He finally succumbed to the illness.,,Advanced 7,Advanced
+adv-tenacious,tenacious,adjective,/tɛnˈeɪʃəs/,determined and refusing to give up,Her tenacious efforts finally succeeded.,,Advanced 7,Advanced
+adv-utilise,utilise,verb,/jˈuːtəlˌaɪz/,to use something for a practical purpose,The building utilises solar panels for heating.,,Advanced 7,Advanced
+adv-vindictive,vindictive,adjective,/vɪndˈɪktɪv/,wanting to hurt someone who has harmed you,She led a vindictive campaign against a rival.,,Advanced 7,Advanced
+adv-groomed,well-groomed,adjective,/wˈɛlɡrˈuːmd/,"clean, neat, and carefully cared for",She is always beautifully well-groomed.,,Advanced 7,Advanced
+adv-windfall,windfall,noun,/wˈɪndfɔːl/,an unexpected amount of money,She received a tax windfall.,,Advanced 7,Advanced
+adv-acquit,acquit,verb,/əkwˈɪt/,to officially decide that someone is not guilty,The court acquitted him of all charges.,,Advanced 8,Advanced
+adv-aggravate,aggravate,verb,/ˈæɡrəvˌeɪt/,to make a problem or illness worse,Stress aggravates the condition.,,Advanced 8,Advanced
+adv-amble,amble,verb,/ˈæmbəl/,"to walk at a slow, relaxed pace",She ambled through the park in the sunshine.,,Advanced 8,Advanced
+adv-amiable,amiable,adjective,/ˈeɪmiəbəl/,friendly and pleasant,Our amiable host made everyone feel welcome.,,Advanced 8,Advanced
+adv-amputate,amputate,verb,/ˈæmpjuːtˌeɪt/,to cut off a part of the body in an operation,Surgeons had to amputate his leg.,,Advanced 8,Advanced
+adv-apathetic,apathetic,adjective,/ˌæpəθˈɛtɪk/,showing no interest or energy,Voters were apathetic about the election.,,Advanced 8,Advanced
+adv-boisterous,boisterous,adjective,/bˈɔɪstərəs/,"noisy, energetic, and cheerful",A boisterous crowd of children filled the hall.,,Advanced 8,Advanced
+adv-burly,burly,adjective,/bˈɜːli/,large and strong,A burly security guard blocked the door.,,Advanced 8,Advanced
+adv-calibrate,calibrate,verb,/kˈælɪbrˌeɪt/,to adjust an instrument so it measures accurately,You must calibrate the scales first.,,Advanced 8,Advanced
+adv-clamber,clamber,verb,/klˈæmbə/,"to climb using your hands and feet, with difficulty",They clambered over the rocks to the beach.,,Advanced 8,Advanced
+adv-conceited,conceited,adjective,/kənsˈiːtɪd/,too proud of yourself and your abilities,He is clever but rather conceited.,,Advanced 8,Advanced
+adv-confide,confide,verb,/kənfˈaɪd/,to tell a secret to someone you trust,She confided her worries to me.,,Advanced 8,Advanced
+adv-contaminate,contaminate,verb,/kəntˈæmɪnˌeɪt/,to make something impure or poisonous,Chemicals contaminated the soil.,,Advanced 8,Advanced
+adv-crestfallen,crestfallen,adjective,/krˈɛstfɔːlən/,sad and disappointed,She looked crestfallen at the news.,,Advanced 8,Advanced
+adv-culpable,culpable,adjective,/kˈʌlpəbəl/,deserving blame,The report found the company culpable.,,Advanced 8,Advanced
+adv-deplete,deplete,verb,/dɪplˈiːt/,to reduce a supply greatly,We are depleting the world's resources.,,Advanced 8,Advanced
+adv-depreciate,depreciate,verb,/dɪprˈiːʃɪˌeɪt/,to fall in value over time,New cars depreciate quickly.,,Advanced 8,Advanced
+adv-despondent,despondent,adjective,/dɪspˈɒndənt/,sad and without hope,She grew despondent after the rejection.,,Advanced 8,Advanced
+adv-digress,digress,verb,/daɪɡrˈɛs/,to move away from the main subject when speaking,"I'm digressing, so let me return to the point.",,Advanced 8,Advanced
+adv-disburse,disburse,verb,/dɪsbˈɜːs/,"to pay out money, especially from a fund",The funds were disbursed to flood victims.,,Advanced 8,Advanced
+adv-dishevelled,dishevelled,adjective,/dɪʃˈɛvəld/,"untidy, especially hair or clothing",He arrived dishevelled after the long walk.,,Advanced 8,Advanced
+adv-downsize,downsize,verb,/dˈaʊnsaɪz/,to reduce the number of employees,The company downsized last year.,,Advanced 8,Advanced
+adv-elation,elation,noun,/ɪlˈeɪʃən/,a feeling of great happiness,A feeling of elation swept over him.,,Advanced 8,Advanced
+adv-embezzle,embezzle,verb,/ɛmbˈɛzəl/,to steal money that is placed in your trust,He embezzled funds from the company.,,Advanced 8,Advanced
+adv-exemplify,exemplify,verb,/ɛɡzˈɛmplɪfˌaɪ/,to be or give a typical example of something,This building exemplifies the style of the period.,,Advanced 8,Advanced
+adv-exhilarated,exhilarated,adjective,/ɛɡzˈɪlərətɪd/,"very happy and excited, full of energy",We felt exhilarated after the ride.,,Advanced 8,Advanced
+adv-gregarious,gregarious,adjective,/ɡrɛɡˈeəriəs/,enjoying the company of other people; sociable,"Being gregarious, she loves big parties.",,Advanced 8,Advanced
+adv-gruelling,gruelling,adjective,/ɡrˈuːəlɪŋ/,extremely tiring and demanding,The team faced a gruelling schedule.,,Advanced 8,Advanced
+adv-headhunt,headhunt,verb,/hˈɛdhʌnt/,to persuade someone to leave their job for another,She was headhunted by a rival firm.,,Advanced 8,Advanced
+adv-indignant,indignant,adjective,/ɪndˈɪɡnənt/,angry at something that seems unfair,He was indignant at being blamed.,,Advanced 8,Advanced
+adv-industrious,industrious,adjective,/ɪndˈʌstriəs/,hard-working,She was an industrious and reliable student.,,Advanced 8,Advanced
+adv-insolvent,insolvent,adjective,/ɪnsˈɒlvənt/,unable to pay your debts,The firm was declared insolvent.,,Advanced 8,Advanced
+adv-interrogate,interrogate,verb,/ɪntˈɛrəɡˌeɪt/,"to question someone closely, often aggressively",Detectives interrogated the suspect for hours.,,Advanced 8,Advanced
+adv-introverted,introverted,adjective,/ˈɪntrəvˌɜːtɪd/,shy and more interested in your own thoughts than socialising,"As an introverted child, he preferred books to games.",,Advanced 8,Advanced
+adv-jubilant,jubilant,adjective,/dʒˈuːbɪlənt/,feeling or showing great joy,A jubilant crowd celebrated the victory.,,Advanced 8,Advanced
+adv-lanky,lanky,adjective,/lˈæŋki/,"tall and thin, and moving rather awkwardly",He was a lanky teenager with untidy hair.,,Advanced 8,Advanced
+adv-legible,legible,adjective,/lˈɛdʒəbəl/,clear enough to read,His handwriting is barely legible.,,Advanced 8,Advanced
+adv-liaise,liaise,verb,/liːˈeɪz/,to work together and exchange information,I liaise with suppliers every day.,,Advanced 8,Advanced
+adv-lurch,lurch,verb,/lˈɜːtʃ/,to move suddenly and unsteadily,The bus lurched forward and threw us back.,,Advanced 8,Advanced
+adv-magnify,magnify,verb,/mˈæɡnɪfˌaɪ/,to make something appear larger,The lens magnifies the cells.,,Advanced 8,Advanced
+adv-menial,menial,adjective,/mˈiːnɪəl/,(of work) needing little skill and low in status,He started with menial tasks like cleaning.,,Advanced 8,Advanced
+adv-narrate,narrate,verb,/nərˈeɪt/,to tell a story or describe events,She narrated the documentary.,,Advanced 8,Advanced
+adv-obstinate,obstinate,adjective,/ˈɒbstɪnət/,stubbornly refusing to change your mind,He is as obstinate as a mule.,,Advanced 8,Advanced
+adv-oppress,oppress,verb,/əprˈɛs/,to treat a group of people cruelly and unfairly,The minority was oppressed for years.,,Advanced 8,Advanced
+adv-pallid,pallid,adjective,/pˈælɪd/,"pale, especially because of illness",His pallid complexion worried the doctor.,,Advanced 8,Advanced
+adv-pollute,pollute,verb,/pəlˈuːt/,"to make air, water, or land dirty",Factories pollute the river with waste.,,Advanced 8,Advanced
+adv-prioritise,prioritise,verb,/praɪˈɒrɪtˌaɪz/,to arrange tasks in order of importance,You must learn to prioritise your tasks.,,Advanced 8,Advanced
+adv-procrastinate,procrastinate,verb,/prəʊkrˈæstɪnˌeɪt/,to delay doing something you should do,Stop procrastinating and start the report.,,Advanced 8,Advanced
+adv-recuperate,recuperate,verb,/rɪkjˈuːpərˌeɪt/,to recover after an illness or effort,He went home to recuperate.,,Advanced 8,Advanced
+adv-remittance,remittance,noun,/rɪmˈɪtəns/,"money sent to someone, often from abroad",The family lives on remittances from abroad.,,Advanced 8,Advanced
+adv-remorseful,remorseful,adjective,/rɪmˈɔːsfəl/,feeling deep regret for something you did,He was clearly remorseful about the lie.,,Advanced 8,Advanced
+adv-satirise,satirise,verb,/sˈætɪrˌaɪz/,to use humour to criticise something,The play satirises modern politics.,,Advanced 8,Advanced
+adv-scruffy,scruffy,adjective,/skrˈʌfi/,untidy and rather dirty,He turned up in scruffy old jeans.,,Advanced 8,Advanced
+adv-sculpt,sculpt,verb,/skˈʌlpt/,to make a figure by shaping material,He sculpted the figure in clay.,,Advanced 8,Advanced
+adv-slouch,slouch,verb,/slˈaʊtʃ/,"to sit or stand with a lazy, drooping posture",Don't slouch at the dinner table.,,Advanced 8,Advanced
+adv-squander,squander,verb,/skwˈɒndə/,"to waste money, time, or resources",He squandered his entire inheritance.,,Advanced 8,Advanced
+adv-stagger,stagger,verb,/stˈæɡə/,to walk unsteadily as if about to fall,He staggered under the weight of the box.,,Advanced 8,Advanced
+adv-stammer,stammer,verb,/stˈæmə/,to speak with pauses and repeated sounds,He stammered nervously through his speech.,,Advanced 8,Advanced
+adv-sterilise,sterilise,verb,/stˈɛrəlˌaɪz/,to make something completely free from germs,Sterilise the equipment before use.,,Advanced 8,Advanced
+adv-subsidise,subsidise,verb,/sˈʌbsɪdˌaɪz/,to help pay for part of the cost of something,The staff meals are subsidised.,,Advanced 8,Advanced
+adv-substantiate,substantiate,verb,/səbstˈænʃɪˌeɪt/,to provide evidence to support a claim,He could not substantiate his accusations.,,Advanced 8,Advanced
+adv-succinct,succinct,adjective,/səksˈɪŋkt/,expressed clearly and in few words,Her answer was clear and succinct.,,Advanced 8,Advanced
+adv-sullen,sullen,adjective,/sˈʌlən/,silently bad-tempered,The sullen teenager refused to speak.,,Advanced 8,Advanced
+adv-summarise,summarise,verb,/sˈʌmərˌaɪz/,to give a short account of the main points,Please summarise the report in a paragraph.,,Advanced 8,Advanced
+adv-synthesise,synthesise,verb,/sˈɪnθəsˌaɪz/,to make something by combining parts,Scientists synthesised the new drug.,,Advanced 8,Advanced
+adv-tactful,tactful,adjective,/tˈæktfəl/,careful not to offend or upset others,He gave a tactful reply to the awkward question.,,Advanced 8,Advanced
+adv-tactless,tactless,adjective,/tˈæktləs/,likely to offend by being too direct,It was a tactless thing to say.,,Advanced 8,Advanced
+adv-thrifty,thrifty,adjective,/θrˈɪfti/,careful with money; not wasteful,Thrifty shoppers compare prices carefully.,,Advanced 8,Advanced
+adv-tiptoe,tiptoe,verb,/tˈɪptəʊ/,to walk quietly on your toes,He tiptoed past the sleeping baby.,,Advanced 8,Advanced
+adv-trudge,trudge,verb,/trˈʌdʒ/,to walk slowly with heavy steps because you are tired,We trudged home through the deep snow.,,Advanced 8,Advanced
+adv-unkempt,unkempt,adjective,/ʌŋkˈɛmpt/,not cared for; untidy,He had an unkempt beard and messy hair.,,Advanced 8,Advanced
+adv-vaccinate,vaccinate,verb,/vˈæksɪnˌeɪt/,to give someone a vaccine,All the children were vaccinated against measles.,,Advanced 8,Advanced
+adv-verbose,verbose,adjective,/vɜːbˈəʊs/,using more words than are needed,The report was long and verbose.,,Advanced 8,Advanced
+adv-vivacious,vivacious,adjective,/vɪvˈeɪʃəs/,lively and full of energy,She was a vivacious and charming host.,,Advanced 8,Advanced
+adv-wiry,wiry,adjective,/wˈaɪəri/,thin but strong,He had the wiry build of a long-distance runner.,,Advanced 8,Advanced
+adv-wistful,wistful,adjective,/wˈɪstfəl/,sadly thinking about something you would like to have,She gave a wistful look at the old house.,,Advanced 8,Advanced
+adv-account-for,account for,phrasal verb,/əkˈaʊnt fɔː/,to explain the reason for something,How do you account for these errors?,,Advanced Phrasal Verbs,Advanced
+adv-back-down,back down,phrasal verb,/bˈæk dˈaʊn/,to withdraw a demand or opinion,Neither side would back down.,,Advanced Phrasal Verbs,Advanced
+adv-back-out,back out,phrasal verb,/bˈæk ˈaʊt/,to withdraw from an agreement,They backed out of the deal at the last minute.,,Advanced Phrasal Verbs,Advanced
+adv-bank-on,bank on,phrasal verb,/bˈæŋk ˈɒn/,to rely on something happening,Don't bank on the weather being fine.,,Advanced Phrasal Verbs,Advanced
+adv-boil-down-to,boil down to,phrasal verb,/bˈɔɪl dˈaʊn tuː/,to be summarised as a single main point,It all boils down to money.,,Advanced Phrasal Verbs,Advanced
+adv-branch-out,branch out,phrasal verb,/brˈæntʃ ˈaʊt/,to expand into a new area of activity,The firm branched out into software.,,Advanced Phrasal Verbs,Advanced
+adv-bring-about,bring about,phrasal verb,/brˈɪŋ əbˈaʊt/,to cause something to happen,The reforms brought about real change.,,Advanced Phrasal Verbs,Advanced
+adv-brush-up-on,brush up on,phrasal verb,/brˈʌʃ ˌʌp ˈɒn/,to improve a skill you have not used for a while,I need to brush up on my French.,,Advanced Phrasal Verbs,Advanced
+adv-call-off,call off,phrasal verb,/kˈɔːl ˈɒf/,to cancel something,They called off the wedding.,,Advanced Phrasal Verbs,Advanced
+adv-carry-on,carry on,phrasal verb,/kˈæri ˈɒn/,to continue doing something,Please carry on with your work.,,Advanced Phrasal Verbs,Advanced
+adv-carry-out,carry out,phrasal verb,/kˈæri ˈaʊt/,to perform or complete a task,Police carried out an investigation.,,Advanced Phrasal Verbs,Advanced
+adv-catch-on,catch on,phrasal verb,/kˈætʃ ˈɒn/,to become popular; to understand,The idea quickly caught on.,,Advanced Phrasal Verbs,Advanced
+adv-come-across,come across,phrasal verb,/kˈʌm əkrˈɒs/,to give a particular impression; to find by chance,She comes across as rather shy.,,Advanced Phrasal Verbs,Advanced
+adv-come-up-with,come up with,phrasal verb,/kˈʌm ˈʌp wɪð/,to think of an idea or plan,She came up with a brilliant plan.,,Advanced Phrasal Verbs,Advanced
+adv-count-on,count on,phrasal verb,/kˈaʊnt ˈɒn/,to depend on someone or something,You can always count on me.,,Advanced Phrasal Verbs,Advanced
+adv-crack-down-on,crack down on,phrasal verb,/krˈæk dˌaʊn ˈɒn/,to start dealing with something strictly,Police are cracking down on speeding.,,Advanced Phrasal Verbs,Advanced
+adv-cut-back-on,cut back on,phrasal verb,/kˈʌt bˈæk ˈɒn/,to reduce the amount of something,We must cut back on spending.,,Advanced Phrasal Verbs,Advanced
+adv-cut-down-on,cut down on,phrasal verb,/kˈʌt dˌaʊn ˈɒn/,to reduce the amount you consume,You should cut down on sugar.,,Advanced Phrasal Verbs,Advanced
+adv-do-away-with,do away with,phrasal verb,/dˈuː əwˈeɪ wɪð/,to get rid of or abolish something,They did away with the old rules.,,Advanced Phrasal Verbs,Advanced
+adv-draw-up,draw up,phrasal verb,/drˈɔː ˈʌp/,to prepare a document or plan,The lawyers drew up a contract.,,Advanced Phrasal Verbs,Advanced
+adv-drop-out,drop out,phrasal verb,/drˈɒp ˈaʊt/,to leave a course or activity before finishing,He dropped out of university.,,Advanced Phrasal Verbs,Advanced
+adv-fall-back-on,fall back on,phrasal verb,/fˈɔːl bˈæk ˈɒn/,to use something when nothing else works,She has some savings to fall back on.,,Advanced Phrasal Verbs,Advanced
+adv-fall-through,fall through,phrasal verb,/fˈɔːl θrˈuː/,to fail to happen or be completed,The property deal fell through.,,Advanced Phrasal Verbs,Advanced
+adv-figure-out,figure out,phrasal verb,/fˈɪɡər ˈaʊt/,to understand or solve something,I can't figure out this puzzle.,,Advanced Phrasal Verbs,Advanced
+adv-fill-in-for,fill in for,phrasal verb,/fˈɪl ɪn fɔː/,to do someone's job temporarily,She filled in for the sick teacher.,,Advanced Phrasal Verbs,Advanced
+adv-get-around-to,get around to,phrasal verb,/ɡɛt ərˈaʊnd tuː/,to finally do something after a delay,I never got around to calling her.,,Advanced Phrasal Verbs,Advanced
+adv-give-in,give in,phrasal verb,/ɡˈɪv ˈɪn/,to stop resisting; to surrender,He finally gave in to their demands.,,Advanced Phrasal Verbs,Advanced
+adv-go-over,go over,phrasal verb,/ɡˌəʊ ˈəʊvə/,to examine or review something,Let's go over the plan once more.,,Advanced Phrasal Verbs,Advanced
+adv-hand-in,hand in,phrasal verb,/hˈænd ˈɪn/,to submit something to a person in authority,Hand in your essays by Friday.,,Advanced Phrasal Verbs,Advanced
+adv-hold-back,hold back,phrasal verb,/hˈəʊld bˈæk/,to stop yourself from doing or showing something,She could not hold back her tears.,,Advanced Phrasal Verbs,Advanced
+adv-hold-up,hold up,phrasal verb,/hˈəʊld ˈʌp/,to delay; to rob using force,Heavy traffic held us up for an hour.,,Advanced Phrasal Verbs,Advanced
+adv-iron-out,iron out,phrasal verb,/ˈaɪən ˈaʊt/,to solve small problems or difficulties,We ironed out the last few problems.,,Advanced Phrasal Verbs,Advanced
+adv-keep-up-with,keep up with,phrasal verb,/kˈiːp ˈʌp wɪð/,to move or progress at the same rate as,I can't keep up with the news.,,Advanced Phrasal Verbs,Advanced
+adv-lay-off,lay off,phrasal verb,/lˈeɪ ˈɒf/,to stop employing someone because there is no work,The factory laid off 200 workers.,,Advanced Phrasal Verbs,Advanced
+adv-look-into,look into,phrasal verb,/lˈʊk ˌɪntʊ/,to investigate something,We will look into your complaint.,,Advanced Phrasal Verbs,Advanced
+adv-look-up-to,look up to,phrasal verb,/lˈʊk ˈʌp tuː/,to admire and respect someone,She looks up to her older sister.,,Advanced Phrasal Verbs,Advanced
+adv-make-up-for,make up for,phrasal verb,/mˌeɪk ˈʌp fɔː/,to compensate for something,He bought flowers to make up for it.,,Advanced Phrasal Verbs,Advanced
+adv-own-up,own up,phrasal verb,/ˈəʊn ˈʌp/,to admit that you did something wrong,No one would own up to the mistake.,,Advanced Phrasal Verbs,Advanced
+adv-pass-out,pass out,phrasal verb,/pˈæs ˈaʊt/,to faint,She passed out in the heat.,,Advanced Phrasal Verbs,Advanced
+adv-phase-out,phase out,phrasal verb,/fˈeɪz ˈaʊt/,to stop using something gradually,They will phase out the old model.,,Advanced Phrasal Verbs,Advanced
+adv-pin-down,pin down,phrasal verb,/pˈɪn dˈaʊn/,to define exactly; to force someone to decide,It's hard to pin down the cause.,,Advanced Phrasal Verbs,Advanced
+adv-point-out,point out,phrasal verb,/pˈɔɪnt ˈaʊt/,to draw attention to something,He kindly pointed out my mistake.,,Advanced Phrasal Verbs,Advanced
+adv-pull-off,pull off,phrasal verb,/pˈʊl ˈɒf/,to succeed in doing something difficult,She pulled off a surprising win.,,Advanced Phrasal Verbs,Advanced
+adv-put-off,put off,phrasal verb,/pˌʊt ˈɒf/,to postpone; to discourage someone,They put off the meeting until Monday.,,Advanced Phrasal Verbs,Advanced
+adv-put-up-with,put up with,phrasal verb,/pˌʊt ˈʌp wɪð/,to tolerate something unpleasant,I won't put up with such rudeness.,,Advanced Phrasal Verbs,Advanced
+adv-rule-out,rule out,phrasal verb,/rˈuːl ˈaʊt/,to remove as a possibility,Police have ruled out foul play.,,Advanced Phrasal Verbs,Advanced
+adv-run-into,run into,phrasal verb,/rˈʌn ˌɪntʊ/,to meet by chance; to experience difficulty,I ran into an old friend in town.,,Advanced Phrasal Verbs,Advanced
+adv-set-out,set out,phrasal verb,/sˈɛt ˈaʊt/,to begin a task with a clear aim; to state clearly,He set out to prove them all wrong.,,Advanced Phrasal Verbs,Advanced
+adv-set-up,set up,phrasal verb,/sˈɛt ˈʌp/,to establish or start something,He set up his own business.,,Advanced Phrasal Verbs,Advanced
+adv-single-out,single out,phrasal verb,/sˈɪŋɡəl ˈaʊt/,to choose one person or thing from a group,He was singled out for special praise.,,Advanced Phrasal Verbs,Advanced
+adv-sort-out,sort out,phrasal verb,/sˈɔːt ˈaʊt/,to organise or resolve something,We finally sorted out the mess.,,Advanced Phrasal Verbs,Advanced
+adv-stand-out,stand out,phrasal verb,/stˈænd ˈaʊt/,to be clearly noticeable,Her talent really stands out.,,Advanced Phrasal Verbs,Advanced
+adv-step-down,step down,phrasal verb,/stˈɛp dˈaʊn/,to resign from an important position,The chairman stepped down last week.,,Advanced Phrasal Verbs,Advanced
+adv-stick-to,stick to,phrasal verb,/stˈɪk tuː/,to continue with something and not change it,Let's stick to the original plan.,,Advanced Phrasal Verbs,Advanced
+adv-sum-up,sum up,phrasal verb,/sˈʌm ˈʌp/,to state the main points briefly,"To sum up, we broadly agree.",,Advanced Phrasal Verbs,Advanced
+adv-take-on,take on,phrasal verb,/tˈeɪk ˈɒn/,to accept work or responsibility,She took on a difficult new project.,,Advanced Phrasal Verbs,Advanced
+adv-take-over,take over,phrasal verb,/tˈeɪk ˈəʊvə/,to gain control of something,A rival firm took over the company.,,Advanced Phrasal Verbs,Advanced
+adv-take-up,take up,phrasal verb,/tˈeɪk ˈʌp/,to start a hobby; to use time or space,She took up painting last year.,,Advanced Phrasal Verbs,Advanced
+adv-track-down,track down,phrasal verb,/trˈæk dˈaʊn/,to find someone or something after searching,Police tracked down the suspect.,,Advanced Phrasal Verbs,Advanced
+adv-turn-down,turn down,phrasal verb,/tˈɜːn dˈaʊn/,to reject or refuse something,He turned down the job offer.,,Advanced Phrasal Verbs,Advanced
+adv-turn-out,turn out,phrasal verb,/tˈɜːn ˈaʊt/,to happen or end in a particular way,In the end it all turned out fine.,,Advanced Phrasal Verbs,Advanced
+adv-wear-off,wear off,phrasal verb,/wˈeər ˈɒf/,to fade or disappear gradually,The effect of the drug wore off.,,Advanced Phrasal Verbs,Advanced
+adv-weigh-up,weigh up,phrasal verb,/wˈeɪ ˈʌp/,to consider something carefully before deciding,Weigh up the pros and cons first.,,Advanced Phrasal Verbs,Advanced
+adv-wind-up,wind up,phrasal verb,/wˈaɪnd ˈʌp/,to bring to an end; to tease someone,They wound up the meeting late.,,Advanced Phrasal Verbs,Advanced
+adv-work-out,work out,phrasal verb,/wˈɜːk ˈaʊt/,to solve or calculate; to exercise,I worked out the answer at last.,,Advanced Phrasal Verbs,Advanced
+adv-ballpark-figure,a ballpark figure,idiom,/ə bˈɔːlpɑːk fˈɪɡə/,a rough estimate,Just give me a ballpark figure.,,Advanced Idioms,Advanced
+adv-blessing-in-disguise,a blessing in disguise,idiom,/ə blˈɛsɪŋ ɪn dɪsɡˈaɪz/,something good that at first seemed bad,Losing that job was a blessing in disguise.,,Advanced Idioms,Advanced
+adv-double-edged-sword,a double-edged sword,idiom,/ə dˈʌbəlˈɛdʒd sˈɔːd/,something with both good and bad effects,Fame can be a double-edged sword.,,Advanced Idioms,Advanced
+adv-far-cry-from,a far cry from,idiom,/ə fˈɑː krˈaɪ frɒm/,very different from something,This flat is a far cry from our old house.,,Advanced Idioms,Advanced
+adv-fish-out-of-water,a fish out of water,idiom,/ə fˈɪʃ ˌaʊtəv wˈɔːtə/,someone who feels uncomfortable in a situation,I felt like a fish out of water at the party.,,Advanced Idioms,Advanced
+adv-grey-area,a grey area,idiom,/ə ɡrˈeɪ ˈeəriə/,a situation where the rules are not clear,The law here is a real grey area.,,Advanced Idioms,Advanced
+adv-labour-of-love,a labour of love,idiom,/ə lˈeɪbər ɒv lˈʌv/,work done for pleasure rather than money,Restoring the boat was a labour of love.,,Advanced Idioms,Advanced
+adv-long-shot,a long shot,idiom,/ə lˈɒŋ ʃˈɒt/,an attempt that is unlikely to succeed,"It's a long shot, but worth trying.",,Advanced Idioms,Advanced
+adv-needle-in-a-haystack,a needle in a haystack,idiom,/ə nˈiːdəl ɪn ə hˈeɪstæk/,something almost impossible to find,Finding him is like finding a needle in a haystack.,,Advanced Idioms,Advanced
+adv-red-flag,a red flag,idiom,/ə rˈɛd flˈæɡ/,a sign of a possible problem or danger,His temper was a red flag.,,Advanced Idioms,Advanced
+adv-silver-lining,a silver lining,idiom,/ə sˈɪlvə lˈaɪnɪŋ/,a hopeful or good side to a bad situation,Every cloud has a silver lining.,,Advanced Idioms,Advanced
+adv-slap-on-the-wrist,a slap on the wrist,idiom,/ə slˈæp ɒnðə rˈɪst/,a very mild punishment,He got just a slap on the wrist.,,Advanced Idioms,Advanced
+adv-storm-in-a-teacup,a storm in a teacup,idiom,/ə stˈɔːm ɪn ə tˈiːkʌp/,a lot of fuss about something unimportant,The whole row was a storm in a teacup.,,Advanced Idioms,Advanced
+adv-wake-up-call,a wake-up call,idiom,/ə wˈeɪkˌʌp kˈɔːl/,an event that makes you realise you must act,The illness was a real wake-up call.,,Advanced Idioms,Advanced
+adv-add-fuel-to-the-fire,add fuel to the fire,idiom,/ˈæd fjˈuːəl tə ðə fˈaɪə/,to make a bad situation worse,His comment only added fuel to the fire.,,Advanced Idioms,Advanced
+adv-drop-of-a-hat,at the drop of a hat,idiom,/æt ðə drˈɒp əvə hˈæt/,"immediately, without hesitation",He would help you at the drop of a hat.,,Advanced Idioms,Advanced
+adv-back-to-square-one,back to square one,idiom,/bˈæk tə skwˈeə wˌɒn/,"back to the start, with no progress made","The plan failed, so it's back to square one.",,Advanced Idioms,Advanced
+adv-beat-around-the-bush,beat around the bush,idiom,/bˈiːt ərˈaʊnd ðə bˈʊʃ/,to avoid talking about the main point,Stop beating around the bush and tell me.,,Advanced Idioms,Advanced
+adv-bend-over-backwards,bend over backwards,idiom,/bˈɛnd ˌəʊvə bˈækwədz/,to try very hard to help someone,They bent over backwards to help us.,,Advanced Idioms,Advanced
+adv-bite-the-bullet,bite the bullet,idiom,/bˈaɪt ðə bˈʊlɪt/,to force yourself to do something unpleasant,I bit the bullet and apologised.,,Advanced Idioms,Advanced
+adv-out-of-proportion,blow things out of proportion,idiom,/blˈəʊ θˈɪŋz ˌaʊtəv prəpˈɔːʃən/,to make something seem more serious than it is,Don't blow it out of proportion.,,Advanced Idioms,Advanced
+adv-break-new-ground,break new ground,idiom,/brˈeɪk njˈuː ɡrˈaʊnd/,to do something innovative,The research breaks new ground.,,Advanced Idioms,Advanced
+adv-burn-midnight-oil,burn the midnight oil,idiom,/bˈɜːn ðə mˈɪdnaɪt ˈɔɪl/,to work late into the night,I burned the midnight oil to finish it.,,Advanced Idioms,Advanced
+adv-by-and-large,by and large,idiom,/baɪ ænd lˈɑːdʒ/,generally; mostly,"By and large, the plan worked well.",,Advanced Idioms,Advanced
+adv-call-it-a-day,call it a day,idiom,/kˈɔːl ɪt ə dˈeɪ/,to decide to stop working for the day,"It's late, so let's call it a day.",,Advanced Idioms,Advanced
+adv-cost-a-fortune,cost a fortune,idiom,/kˈɒst ə fˈɔːtʃuːn/,to be very expensive,The repairs cost a fortune.,,Advanced Idioms,Advanced
+adv-cut-corners,cut corners,idiom,/kˈʌt kˈɔːnəz/,"to do something cheaply or quickly, harming quality",Never cut corners on safety.,,Advanced Idioms,Advanced
+adv-face-the-music,face the music,idiom,/fˈeɪs ðə mjˈuːzɪk/,to accept the unpleasant results of your actions,It's time to face the music.,,Advanced Idioms,Advanced
+adv-cold-feet,get cold feet,idiom,/ɡɛt kˈəʊld fˈiːt/,to become nervous before an important event,He got cold feet before the wedding.,,Advanced Idioms,Advanced
+adv-get-ball-rolling,get the ball rolling,idiom,/ɡɛt ðə bˈɔːl rˈəʊlɪŋ/,to start something happening,Let's get the ball rolling on the project.,,Advanced Idioms,Advanced
+adv-go-extra-mile,go the extra mile,idiom,/ɡˌəʊ ðɪ ˈɛkstrə mˈaɪl/,to make more effort than is expected,She always goes the extra mile for clients.,,Advanced Idioms,Advanced
+adv-last-laugh,have the last laugh,idiom,/hæv ðə lˈæst lˈæf/,"to succeed in the end, despite earlier difficulty",She had the last laugh when the firm grew.,,Advanced Idioms,Advanced
+adv-hit-rock-bottom,hit rock bottom,idiom,/hˈɪt rˈɒk bˈɒtəm/,to reach the lowest possible point,Her confidence hit rock bottom.,,Advanced Idioms,Advanced
+adv-hit-nail-on-head,hit the nail on the head,idiom,/hˈɪt ðə nˈeɪl ɒnðə hˈɛd/,to describe exactly what is causing a problem,You've hit the nail on the head.,,Advanced Idioms,Advanced
+adv-in-a-nutshell,in a nutshell,idiom,/ɪn ə nˈʌtʃɛl/,in a few words; briefly,"In a nutshell, we won the contract.",,Advanced Idioms,Advanced
+adv-in-full-swing,in full swing,idiom,/ɪn fˈʊl swˈɪŋ/,"at the busiest, most active stage",By nine the party was in full swing.,,Advanced Idioms,Advanced
+adv-in-hot-water,in hot water,idiom,/ɪn hˈɒt wˈɔːtə/,in trouble,He's in hot water with his boss again.,,Advanced Idioms,Advanced
+adv-in-the-long-run,in the long run,idiom,/ɪnðə lˈɒŋ rˈʌn/,over a long period of time,It will be cheaper in the long run.,,Advanced Idioms,Advanced
+adv-in-the-same-boat,in the same boat,idiom,/ɪnðə sˈeɪm bˈəʊt/,in the same difficult situation as others,We're all in the same boat here.,,Advanced Idioms,Advanced
+adv-jump-on-bandwagon,jump on the bandwagon,idiom,/dʒˈʌmp ɒnðə bˈændwæɡən/,to join something because it is popular,Everyone jumped on the bandwagon.,,Advanced Idioms,Advanced
+adv-keep-an-eye-on,keep an eye on,idiom,/kˈiːp ən ˈaɪ ˈɒn/,to watch someone or something carefully,Can you keep an eye on the baby?,,Advanced Idioms,Advanced
+adv-chin-up,keep your chin up,idiom,/kˈiːp jɔː tʃˈɪn ˈʌp/,to stay cheerful in a difficult situation,Keep your chin up; things will improve.,,Advanced Idioms,Advanced
+adv-cat-out-of-bag,let the cat out of the bag,idiom,/lˈɛt ðə kˈæt ˌaʊtəv ðə bˈæɡ/,to reveal a secret by accident,She let the cat out of the bag about the party.,,Advanced Idioms,Advanced
+adv-miss-the-boat,miss the boat,idiom,/mˈɪs ðə bˈəʊt/,to miss an opportunity,Invest now or you'll miss the boat.,,Advanced Idioms,Advanced
+adv-on-cloud-nine,on cloud nine,idiom,/ˌɒn klˈaʊd nˈaɪn/,extremely happy,She was on cloud nine after the news.,,Advanced Idioms,Advanced
+adv-on-the-fence,on the fence,idiom,/ɒnðə fˈɛns/,unable to decide between two options,I'm still on the fence about the offer.,,Advanced Idioms,Advanced
+adv-on-thin-ice,on thin ice,idiom,/ˌɒn θˈɪn ˈaɪs/,in a risky or dangerous situation,You're on thin ice with that attitude.,,Advanced Idioms,Advanced
+adv-pull-strings,pull strings,idiom,/pˈʊl strˈɪŋz/,to use influence secretly to get something,He pulled strings to get the job.,,Advanced Idioms,Advanced
+adv-eggs-in-one-basket,put all your eggs in one basket,idiom,/pˌʊt ˈɔːl jɔːr ˈɛɡz ɪn wˈɒn bˈæskɪt/,to risk everything on a single thing,Don't put all your eggs in one basket.,,Advanced Idioms,Advanced
+adv-read-between-lines,read between the lines,idiom,/rˈiːd bɪtwˌiːn ðə lˈaɪnz/,to understand a hidden meaning,Read between the lines of his email.,,Advanced Idioms,Advanced
+adv-rock-the-boat,rock the boat,idiom,/rˈɒk ðə bˈəʊt/,to cause problems by changing a stable situation,Don't rock the boat just before the deal.,,Advanced Idioms,Advanced
+adv-second-nature,second nature,idiom,/sˈɛkənd nˈeɪtʃə/,something you do so easily it seems natural,"After years of practice, it's second nature.",,Advanced Idioms,Advanced
+adv-steal-thunder,steal someone's thunder,idiom,/stˈiːl sˈʌmwɒnz θˈʌndə/,to take attention or praise away from someone,Don't steal her thunder on her big day.,,Advanced Idioms,Advanced
+adv-pinch-of-salt,take with a pinch of salt,idiom,/tˈeɪk wɪð ə pˈɪntʃ ɒv sˈɒlt/,to not completely believe something,Take his story with a pinch of salt.,,Advanced Idioms,Advanced
+adv-ball-in-your-court,the ball is in your court,idiom,/ðə bˈɔːl ɪz ɪn jɔː kˈɔːt/,it is your turn to take action,I've done my part; the ball is in your court.,,Advanced Idioms,Advanced
+adv-best-of-both-worlds,the best of both worlds,idiom,/ðə bˈɛst ɒv bˈəʊθ wˈɜːldz/,the benefits of two different things at once,Working from home gives the best of both worlds.,,Advanced Idioms,Advanced
+adv-bottom-line,the bottom line,idiom,/ðə bˈɒtəm lˈaɪn/,the most important fact to consider,The bottom line is that we need more money.,,Advanced Idioms,Advanced
+adv-calm-before-the-storm,the calm before the storm,idiom,/ðə kˈɑːm bɪfˌɔː ðə stˈɔːm/,a quiet period just before a time of trouble,This quiet is the calm before the storm.,,Advanced Idioms,Advanced
+adv-elephant-in-the-room,the elephant in the room,idiom,/ðɪ ˈɛlɪfənt ɪnðə rˈuːm/,an obvious problem that no one wants to discuss,Let's address the elephant in the room.,,Advanced Idioms,Advanced
+adv-last-straw,the last straw,idiom,/ðə lˈæst strˈɔː/,the final problem that makes you give up,His rudeness was the last straw.,,Advanced Idioms,Advanced
+adv-tip-of-the-iceberg,the tip of the iceberg,idiom,/ðə tˈɪp ɒvðɪ ˈaɪsbɜːɡ/,"a small, visible part of a much larger problem",These complaints are just the tip of the iceberg.,,Advanced Idioms,Advanced
+adv-whole-nine-yards,the whole nine yards,idiom,/ðə hˈəʊl nˈaɪn jˈɑːdz/,everything possible; the whole lot,"They decorated the hall, the whole nine yards.",,Advanced Idioms,Advanced
+adv-throw-in-the-towel,throw in the towel,idiom,/θrˈəʊ ɪnðə tˈaʊəl/,to give up,"After years of trying, he threw in the towel.",,Advanced Idioms,Advanced
+adv-up-in-the-air,up in the air,idiom,/ˌʌp ɪnðɪ ˈeə/,uncertain or not yet decided,Our holiday plans are still up in the air.,,Advanced Idioms,Advanced
+adv-water-under-the-bridge,water under the bridge,idiom,/wˈɔːtər ˌʌndə ðə brˈɪdʒ/,past problems that are now forgotten,That argument is water under the bridge now.,,Advanced Idioms,Advanced
